@@ -1,0 +1,19 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning",
+      "Microsoft.KernelMemory": "Information"
+    }
+  },
+  "AllowedHosts": "*",
+  "JwtSettings": {
+    "SecretKey": "YourSuperSecretKeyThatIsAtLeast32CharactersLongForHS256Algorithm!",
+    "Issuer": "RagDocumentAPI",
+    "Audience": "RagDocumentAPIUsers",
+    "ExpirationMinutes": 1440
+  },
+  "OpenAI": {
+    "ApiKey": ""
+  }
+}

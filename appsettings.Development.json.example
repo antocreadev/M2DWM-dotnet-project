@@ -1,0 +1,18 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Debug",
+      "Microsoft.AspNetCore": "Information",
+      "Microsoft.KernelMemory": "Debug"
+    }
+  },
+  "JwtSettings": {
+    "SecretKey": "DevSecretKeyThatIsAtLeast32CharactersLongForTestingPurposes!",
+    "Issuer": "RagDocumentAPI",
+    "Audience": "RagDocumentAPIUsers",
+    "ExpirationMinutes": 1440
+  },
+  "OpenAI": {
+    "ApiKey": "your-development-api-key-here"
+  }
+}

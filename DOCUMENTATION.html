@@ -1,0 +1,1288 @@
+<!DOCTYPE html><html><head>
+      <title>DOCUMENTATION</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex.min.css">
+      
+      
+      <script src="https://cdn.jsdelivr.net/npm/mermaid@11.12.1/dist/mermaid.min.js"></script>
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <!-- The content below will be included at the end of the <head> element. --><script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script></head><body for="html-export">
+    
+    
+      <div class="crossnote markdown-preview  ">
+      
+<h1 id="-documentation-complète---rag-document-app">📚 Documentation Complète - RAG Document App </h1>
+<h2 id="table-des-matières">Table des Matières </h2>
+<ol>
+<li><a href="#vue-densemble">Vue d'ensemble</a></li>
+<li><a href="#architecture-de-lapplication">Architecture de l'Application</a></li>
+<li><a href="#sch%C3%A9ma-de-la-base-de-donn%C3%A9es">Schéma de la Base de Données</a></li>
+<li><a href="#audit-des-fichiers">Audit des Fichiers</a></li>
+<li><a href="#flux-dutilisation">Flux d'Utilisation</a></li>
+<li><a href="#architecture-ia--rag">Architecture IA / RAG</a></li>
+<li><a href="#sch%C3%A9ma-des-api">Schéma des API</a></li>
+<li><a href="#diagrammes-de-s%C3%A9quence">Diagramme de Séquence</a></li>
+</ol>
+<hr>
+<h2 id="vue-densemble">Vue d'ensemble </h2>
+<p>Cette application est un <strong>système RAG (Retrieval-Augmented Generation)</strong> qui permet de :</p>
+<ul>
+<li>📄 <strong>Uploader des documents</strong> (PDF, Word, Excel, PowerPoint, TXT, MD, HTML)</li>
+<li>💬 <strong>Poser des questions</strong> sur ces documents via un chat IA</li>
+<li>🔗 <strong>Visualiser les similarités</strong> entre documents sous forme de graphe interactif</li>
+<li>🔐 <strong>Authentification sécurisée</strong> via JWT</li>
+</ul>
+<h3 id="technologies-utilisées">Technologies Utilisées </h3>
+<table>
+<thead>
+<tr>
+<th>Composant</th>
+<th>Technologie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Backend</td>
+<td><a href="http://ASP.NET">ASP.NET</a> Core (.NET 10)</td>
+</tr>
+<tr>
+<td>Base de données</td>
+<td>SQLite avec Entity Framework Core</td>
+</tr>
+<tr>
+<td>IA / RAG</td>
+<td>Microsoft Kernel Memory + OpenAI</td>
+</tr>
+<tr>
+<td>Embeddings</td>
+<td>OpenAI <code>text-embedding-3-small</code></td>
+</tr>
+<tr>
+<td>Chat IA</td>
+<td>OpenAI GPT-4o</td>
+</tr>
+<tr>
+<td>OCR</td>
+<td>OpenAI Vision (GPT-4o) + PDFtoImage</td>
+</tr>
+<tr>
+<td>Frontend</td>
+<td>HTML/CSS/JavaScript vanilla + vis.js</td>
+</tr>
+<tr>
+<td>Auth</td>
+<td>JWT (JSON Web Tokens) + BCrypt</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="architecture-de-lapplication">Architecture de l'Application </h2>
+<div class="mermaid">graph TB
+    subgraph "Frontend (wwwroot/index.html)"
+        UI[Interface Utilisateur]
+        AUTH_UI[Formulaires Auth]
+        DOCS_UI[Gestion Documents]
+        CHAT_UI[Chat RAG]
+        GRAPH_UI[Graphe Similarité]
+    end
+
+    subgraph "API Layer (Endpoints/)"
+        AUTH_EP[AuthEndpoints]
+        DOC_EP[DocumentEndpoints]
+        CHAT_EP[ChatEndpoints]
+        GRAPH_EP[GraphEndpoints]
+    end
+
+    subgraph "Services Layer (Services/)"
+        AUTH_SVC[AuthService]
+        DOC_SVC[DocumentService]
+        SIM_SVC[SimilarityService]
+        OCR_SVC[OcrService]
+    end
+
+    subgraph "Data Layer"
+        DB[(SQLite Database)]
+        CTX[AppDbContext]
+        FILES[/Uploads/ Files/]
+    end
+
+    subgraph "AI Layer"
+        KM[Kernel Memory]
+        OAI[OpenAI API]
+        EMB[Embeddings API]
+        VIS[Vision API]
+    end
+
+    UI --&gt; AUTH_EP
+    UI --&gt; DOC_EP
+    UI --&gt; CHAT_EP
+    UI --&gt; GRAPH_EP
+
+    AUTH_EP --&gt; AUTH_SVC
+    DOC_EP --&gt; DOC_SVC
+    CHAT_EP --&gt; DOC_SVC
+    GRAPH_EP --&gt; SIM_SVC
+
+    DOC_SVC --&gt; SIM_SVC
+    DOC_SVC --&gt; OCR_SVC
+    DOC_SVC --&gt; KM
+    SIM_SVC --&gt; EMB
+    OCR_SVC --&gt; VIS
+
+    AUTH_SVC --&gt; CTX
+    DOC_SVC --&gt; CTX
+    SIM_SVC --&gt; CTX
+
+    CTX --&gt; DB
+    DOC_SVC --&gt; FILES
+
+    KM --&gt; OAI
+    EMB --&gt; OAI
+    VIS --&gt; OAI
+
+    style UI fill:#00d2ff,color:#000
+    style KM fill:#ff6b6b,color:#fff
+    style DB fill:#2ed573,color:#000
+</div><hr>
+<h2 id="schéma-de-la-base-de-données">Schéma de la Base de Données </h2>
+<div class="mermaid">erDiagram
+    Users ||--o{ Documents : "possède"
+    Documents ||--o{ DocumentSimilarities : "source"
+    Documents ||--o{ DocumentSimilarities : "cible"
+
+    Users {
+        int Id PK
+        string Email UK "256 chars max"
+        string PasswordHash "BCrypt hash"
+        string Name "100 chars max"
+        datetime CreatedAt
+    }
+
+    Documents {
+        int Id PK
+        string FileName "Nom unique UUID"
+        string OriginalFileName "Nom original"
+        string ContentType "MIME type"
+        long FileSize "Taille en bytes"
+        string MemoryDocumentId "ID Kernel Memory"
+        string EmbeddingJson "Vecteur embedding JSON"
+        datetime UploadedAt
+        int UserId FK
+    }
+
+    DocumentSimilarities {
+        int Id PK
+        int SourceDocumentId FK
+        int TargetDocumentId FK
+        double SimilarityScore "0.0 à 1.0"
+        datetime CalculatedAt
+    }
+</div><h3 id="relations">Relations </h3>
+<table>
+<thead>
+<tr>
+<th>Relation</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Users → Documents</td>
+<td>1:N</td>
+<td>Un utilisateur peut avoir plusieurs documents</td>
+</tr>
+<tr>
+<td>Documents → DocumentSimilarities</td>
+<td>N:M</td>
+<td>Les documents sont liés par des arêtes de similarité</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="audit-des-fichiers">Audit des Fichiers </h2>
+<h3 id="-structure-du-projet">📁 Structure du Projet </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>projet-net/
+├── Program.cs                    # Point d'entrée, configuration DI
+├── appsettings.json             # Configuration (JWT, OpenAI)
+├── Data/
+│   └── AppDbContext.cs          # Contexte EF Core
+├── Models/
+│   ├── User.cs                  # Modèle utilisateur
+│   ├── Document.cs              # Modèle document
+│   └── DocumentSimilarity.cs    # Modèle arête de similarité
+├── DTOs/
+│   ├── AuthDTOs.cs              # DTOs authentification
+│   ├── DocumentDTOs.cs          # DTOs documents/chat
+│   └── GraphDTOs.cs             # DTOs graphe
+├── Endpoints/
+│   ├── AuthEndpoints.cs         # Routes /api/auth
+│   ├── DocumentEndpoints.cs     # Routes /api/documents
+│   ├── ChatEndpoints.cs         # Routes /api/chat
+│   └── GraphEndpoints.cs        # Routes /api/graph
+├── Services/
+│   ├── AuthService.cs           # Logique JWT
+│   ├── DocumentService.cs       # Logique documents + RAG
+│   ├── SimilarityService.cs     # Calcul similarités
+│   └── OcrService.cs            # OCR via Vision
+├── Uploads/                     # Fichiers uploadés
+└── wwwroot/
+    └── index.html               # Frontend SPA
+</code></pre><hr>
+<h3 id="-programcs---point-dentrée">📄 Program.cs - Point d'Entrée </h3>
+<p><strong>Rôle</strong> : Configure l'application, l'injection de dépendances, le middleware et démarre le serveur.</p>
+<pre data-role="codeBlock" data-info="csharp" class="language-csharp csharp"><code><span class="token comment">// SECTION 1: Configuration des limites de fichiers (100 MB max)</span>
+builder<span class="token punctuation">.</span>Services<span class="token punctuation">.</span><span class="token generic-method"><span class="token function">Configure</span><span class="token generic class-name"><span class="token punctuation">&lt;</span>FormOptions<span class="token punctuation">&gt;</span></span></span><span class="token punctuation">(</span>options <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+    options<span class="token punctuation">.</span>MultipartBodyLengthLimit <span class="token operator">=</span> <span class="token number">104857600</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+builder<span class="token punctuation">.</span>WebHost<span class="token punctuation">.</span><span class="token function">ConfigureKestrel</span><span class="token punctuation">(</span>options <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+    options<span class="token punctuation">.</span>Limits<span class="token punctuation">.</span>MaxRequestBodySize <span class="token operator">=</span> <span class="token number">104857600</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// SECTION 2: Configuration SQLite</span>
+<span class="token class-name"><span class="token keyword keyword-var">var</span></span> dbPath <span class="token operator">=</span> Path<span class="token punctuation">.</span><span class="token function">Combine</span><span class="token punctuation">(</span>Directory<span class="token punctuation">.</span><span class="token function">GetCurrentDirectory</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">,</span> <span class="token string">"ragdocument.db"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+builder<span class="token punctuation">.</span>Services<span class="token punctuation">.</span><span class="token generic-method"><span class="token function">AddDbContext</span><span class="token generic class-name"><span class="token punctuation">&lt;</span>AppDbContext<span class="token punctuation">&gt;</span></span></span><span class="token punctuation">(</span>opt <span class="token operator">=&gt;</span> opt<span class="token punctuation">.</span><span class="token function">UseSqlite</span><span class="token punctuation">(</span><span class="token interpolation-string"><span class="token string">$"Data Source=</span><span class="token interpolation"><span class="token punctuation">{</span><span class="token expression language-csharp">dbPath</span><span class="token punctuation">}</span></span><span class="token string">"</span></span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// SECTION 3: Configuration JWT pour l'authentification</span>
+builder<span class="token punctuation">.</span>Services<span class="token punctuation">.</span><span class="token function">AddAuthentication</span><span class="token punctuation">(</span>JwtBearerDefaults<span class="token punctuation">.</span>AuthenticationScheme<span class="token punctuation">)</span>
+    <span class="token punctuation">.</span><span class="token function">AddJwtBearer</span><span class="token punctuation">(</span>options <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+        options<span class="token punctuation">.</span>TokenValidationParameters <span class="token operator">=</span> <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">TokenValidationParameters</span> <span class="token punctuation">{</span>
+            ValidateIssuerSigningKey <span class="token operator">=</span> <span class="token boolean">true</span><span class="token punctuation">,</span>
+            IssuerSigningKey <span class="token operator">=</span> <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">SymmetricSecurityKey</span><span class="token punctuation">(</span>Encoding<span class="token punctuation">.</span>UTF8<span class="token punctuation">.</span><span class="token function">GetBytes</span><span class="token punctuation">(</span>secretKey<span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
+            <span class="token comment">// ... autres validations</span>
+        <span class="token punctuation">}</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// SECTION 4: Configuration Kernel Memory (RAG)</span>
+builder<span class="token punctuation">.</span>Services<span class="token punctuation">.</span><span class="token generic-method"><span class="token function">AddSingleton</span><span class="token generic class-name"><span class="token punctuation">&lt;</span>IKernelMemory<span class="token punctuation">&gt;</span></span></span><span class="token punctuation">(</span>sp <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+    <span class="token keyword keyword-return">return</span> <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">KernelMemoryBuilder</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token punctuation">.</span><span class="token function">WithOpenAIDefaults</span><span class="token punctuation">(</span>openAiApiKey<span class="token punctuation">)</span>  <span class="token comment">// Utilise GPT pour embeddings + génération</span>
+        <span class="token punctuation">.</span><span class="token function">WithSimpleVectorDb</span><span class="token punctuation">(</span><span class="token punctuation">)</span>               <span class="token comment">// Base vectorielle en mémoire</span>
+        <span class="token punctuation">.</span><span class="token function">WithSimpleFileStorage</span><span class="token punctuation">(</span><span class="token punctuation">)</span>            <span class="token comment">// Stockage fichiers en mémoire</span>
+        <span class="token punctuation">.</span><span class="token generic-method"><span class="token function">Build</span><span class="token generic class-name"><span class="token punctuation">&lt;</span>MemoryServerless<span class="token punctuation">&gt;</span></span></span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// SECTION 5: Injection des services métier</span>
+builder<span class="token punctuation">.</span>Services<span class="token punctuation">.</span><span class="token generic-method"><span class="token function">AddScoped</span><span class="token generic class-name"><span class="token punctuation">&lt;</span>IAuthService<span class="token punctuation">,</span> AuthService<span class="token punctuation">&gt;</span></span></span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+builder<span class="token punctuation">.</span>Services<span class="token punctuation">.</span><span class="token generic-method"><span class="token function">AddScoped</span><span class="token generic class-name"><span class="token punctuation">&lt;</span>IOcrService<span class="token punctuation">,</span> OcrService<span class="token punctuation">&gt;</span></span></span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+builder<span class="token punctuation">.</span>Services<span class="token punctuation">.</span><span class="token generic-method"><span class="token function">AddScoped</span><span class="token generic class-name"><span class="token punctuation">&lt;</span>ISimilarityService<span class="token punctuation">,</span> SimilarityService<span class="token punctuation">&gt;</span></span></span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+builder<span class="token punctuation">.</span>Services<span class="token punctuation">.</span><span class="token generic-method"><span class="token function">AddScoped</span><span class="token generic class-name"><span class="token punctuation">&lt;</span>IDocumentService<span class="token punctuation">,</span> DocumentService<span class="token punctuation">&gt;</span></span></span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// SECTION 6: Mapping des endpoints</span>
+app<span class="token punctuation">.</span><span class="token function">MapAuthEndpoints</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>      <span class="token comment">// /api/auth/*</span>
+app<span class="token punctuation">.</span><span class="token function">MapDocumentEndpoints</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>  <span class="token comment">// /api/documents/*</span>
+app<span class="token punctuation">.</span><span class="token function">MapChatEndpoints</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>      <span class="token comment">// /api/chat/*</span>
+app<span class="token punctuation">.</span><span class="token function">MapGraphEndpoints</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>     <span class="token comment">// /api/graph/*</span>
+</code></pre><hr>
+<h3 id="-modelsusercs---modèle-utilisateur">📄 Models/User.cs - Modèle Utilisateur </h3>
+<p><strong>Rôle</strong> : Représente un utilisateur inscrit dans le système.</p>
+<pre data-role="codeBlock" data-info="csharp" class="language-csharp csharp"><code><span class="token keyword keyword-public">public</span> <span class="token keyword keyword-class">class</span> <span class="token class-name">User</span>
+<span class="token punctuation">{</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-int">int</span></span> Id <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>                  <span class="token comment">// Clé primaire auto-incrémentée</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-string">string</span></span> Email <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>            <span class="token comment">// Email unique (login)</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-string">string</span></span> PasswordHash <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>     <span class="token comment">// Hash BCrypt du mot de passe</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-string">string</span></span> Name <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>             <span class="token comment">// Nom d'affichage</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name">DateTime</span> CreatedAt <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>      <span class="token comment">// Date d'inscription</span>
+
+    <span class="token comment">// Navigation: liste des documents appartenant à l'utilisateur</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name">ICollection<span class="token punctuation">&lt;</span>Document<span class="token punctuation">&gt;</span></span> Documents <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span> <span class="token operator">=</span> <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">List<span class="token punctuation">&lt;</span>Document<span class="token punctuation">&gt;</span></span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre><hr>
+<h3 id="-modelsdocumentcs---modèle-document">📄 Models/Document.cs - Modèle Document </h3>
+<p><strong>Rôle</strong> : Représente un document uploadé avec ses métadonnées et son embedding.</p>
+<pre data-role="codeBlock" data-info="csharp" class="language-csharp csharp"><code><span class="token keyword keyword-public">public</span> <span class="token keyword keyword-class">class</span> <span class="token class-name">Document</span>
+<span class="token punctuation">{</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-int">int</span></span> Id <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>                  <span class="token comment">// Clé primaire</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-string">string</span></span> FileName <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>         <span class="token comment">// Nom UUID sur le disque (ex: a1b2c3.pdf)</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-string">string</span></span> OriginalFileName <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span> <span class="token comment">// Nom original (ex: rapport.pdf)</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-string">string</span></span> ContentType <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>      <span class="token comment">// MIME type (ex: application/pdf)</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-long">long</span></span> FileSize <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>           <span class="token comment">// Taille en bytes</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-string">string</span><span class="token punctuation">?</span></span> MemoryDocumentId <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span><span class="token comment">// ID dans Kernel Memory pour recherche RAG</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-string">string</span><span class="token punctuation">?</span></span> EmbeddingJson <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>   <span class="token comment">// Vecteur 1536 dimensions stocké en JSON</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name">DateTime</span> UploadedAt <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>     <span class="token comment">// Date d'upload</span>
+
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-int">int</span></span> UserId <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>              <span class="token comment">// Clé étrangère vers User</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name">User</span> User <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>               <span class="token comment">// Navigation vers le propriétaire</span>
+
+    <span class="token comment">// Relations pour le graphe de similarité</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name">ICollection<span class="token punctuation">&lt;</span>DocumentSimilarity<span class="token punctuation">&gt;</span></span> SimilaritiesAsSource <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name">ICollection<span class="token punctuation">&lt;</span>DocumentSimilarity<span class="token punctuation">&gt;</span></span> SimilaritiesAsTarget <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre><hr>
+<h3 id="-modelsdocumentsimilaritycs---arête-de-similarité">📄 Models/DocumentSimilarity.cs - Arête de Similarité </h3>
+<p><strong>Rôle</strong> : Représente une arête dans le graphe de similarité entre deux documents.</p>
+<pre data-role="codeBlock" data-info="csharp" class="language-csharp csharp"><code><span class="token keyword keyword-public">public</span> <span class="token keyword keyword-class">class</span> <span class="token class-name">DocumentSimilarity</span>
+<span class="token punctuation">{</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-int">int</span></span> Id <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>                  <span class="token comment">// Clé primaire</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-int">int</span></span> SourceDocumentId <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>    <span class="token comment">// Document source (nœud A)</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name">Document</span> SourceDocument <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span> <span class="token comment">// Navigation</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-int">int</span></span> TargetDocumentId <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>    <span class="token comment">// Document cible (nœud B)</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name">Document</span> TargetDocument <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span> <span class="token comment">// Navigation</span>
+
+    <span class="token doc-comment comment">/// Score entre 0 (aucune similarité) et 1 (identiques)</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-double">double</span></span> SimilarityScore <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>
+
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name">DateTime</span> CalculatedAt <span class="token punctuation">{</span> <span class="token keyword keyword-get">get</span><span class="token punctuation">;</span> <span class="token keyword keyword-set">set</span><span class="token punctuation">;</span> <span class="token punctuation">}</span>   <span class="token comment">// Quand le calcul a été fait</span>
+<span class="token punctuation">}</span>
+</code></pre><hr>
+<h3 id="-dataappdbcontextcs---contexte-ef-core">📄 Data/AppDbContext.cs - Contexte EF Core </h3>
+<p><strong>Rôle</strong> : Configure Entity Framework Core, les tables et leurs relations.</p>
+<pre data-role="codeBlock" data-info="csharp" class="language-csharp csharp"><code><span class="token keyword keyword-public">public</span> <span class="token keyword keyword-class">class</span> <span class="token class-name">AppDbContext</span> <span class="token punctuation">:</span> <span class="token type-list"><span class="token class-name">DbContext</span></span>
+<span class="token punctuation">{</span>
+    <span class="token comment">// Déclaration des tables</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name">DbSet<span class="token punctuation">&lt;</span>User<span class="token punctuation">&gt;</span></span> Users <span class="token operator">=&gt;</span> <span class="token generic-method"><span class="token function">Set</span><span class="token generic class-name"><span class="token punctuation">&lt;</span>User<span class="token punctuation">&gt;</span></span></span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name">DbSet<span class="token punctuation">&lt;</span>Document<span class="token punctuation">&gt;</span></span> Documents <span class="token operator">=&gt;</span> <span class="token generic-method"><span class="token function">Set</span><span class="token generic class-name"><span class="token punctuation">&lt;</span>Document<span class="token punctuation">&gt;</span></span></span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name">DbSet<span class="token punctuation">&lt;</span>DocumentSimilarity<span class="token punctuation">&gt;</span></span> DocumentSimilarities <span class="token operator">=&gt;</span> <span class="token generic-method"><span class="token function">Set</span><span class="token generic class-name"><span class="token punctuation">&lt;</span>DocumentSimilarity<span class="token punctuation">&gt;</span></span></span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+    <span class="token keyword keyword-protected">protected</span> <span class="token keyword keyword-override">override</span> <span class="token return-type class-name"><span class="token keyword keyword-void">void</span></span> <span class="token function">OnModelCreating</span><span class="token punctuation">(</span><span class="token class-name">ModelBuilder</span> modelBuilder<span class="token punctuation">)</span>
+    <span class="token punctuation">{</span>
+        <span class="token comment">// Configuration User: Email unique, champs requis</span>
+        modelBuilder<span class="token punctuation">.</span><span class="token generic-method"><span class="token function">Entity</span><span class="token generic class-name"><span class="token punctuation">&lt;</span>User<span class="token punctuation">&gt;</span></span></span><span class="token punctuation">(</span>entity <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+            entity<span class="token punctuation">.</span><span class="token function">HasKey</span><span class="token punctuation">(</span>u <span class="token operator">=&gt;</span> u<span class="token punctuation">.</span>Id<span class="token punctuation">)</span><span class="token punctuation">;</span>
+            entity<span class="token punctuation">.</span><span class="token function">HasIndex</span><span class="token punctuation">(</span>u <span class="token operator">=&gt;</span> u<span class="token punctuation">.</span>Email<span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">IsUnique</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+            entity<span class="token punctuation">.</span><span class="token function">Property</span><span class="token punctuation">(</span>u <span class="token operator">=&gt;</span> u<span class="token punctuation">.</span>Email<span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">IsRequired</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">HasMaxLength</span><span class="token punctuation">(</span><span class="token number">256</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token comment">// Configuration Document: relation cascade avec User</span>
+        modelBuilder<span class="token punctuation">.</span><span class="token generic-method"><span class="token function">Entity</span><span class="token generic class-name"><span class="token punctuation">&lt;</span>Document<span class="token punctuation">&gt;</span></span></span><span class="token punctuation">(</span>entity <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+            entity<span class="token punctuation">.</span><span class="token function">HasOne</span><span class="token punctuation">(</span>d <span class="token operator">=&gt;</span> d<span class="token punctuation">.</span>User<span class="token punctuation">)</span>
+                <span class="token punctuation">.</span><span class="token function">WithMany</span><span class="token punctuation">(</span>u <span class="token operator">=&gt;</span> u<span class="token punctuation">.</span>Documents<span class="token punctuation">)</span>
+                <span class="token punctuation">.</span><span class="token function">HasForeignKey</span><span class="token punctuation">(</span>d <span class="token operator">=&gt;</span> d<span class="token punctuation">.</span>UserId<span class="token punctuation">)</span>
+                <span class="token punctuation">.</span><span class="token function">OnDelete</span><span class="token punctuation">(</span>DeleteBehavior<span class="token punctuation">.</span>Cascade<span class="token punctuation">)</span><span class="token punctuation">;</span>  <span class="token comment">// Supprime docs si user supprimé</span>
+        <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token comment">// Configuration DocumentSimilarity: index unique source+target</span>
+        modelBuilder<span class="token punctuation">.</span><span class="token generic-method"><span class="token function">Entity</span><span class="token generic class-name"><span class="token punctuation">&lt;</span>DocumentSimilarity<span class="token punctuation">&gt;</span></span></span><span class="token punctuation">(</span>entity <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+            entity<span class="token punctuation">.</span><span class="token function">HasIndex</span><span class="token punctuation">(</span>ds <span class="token operator">=&gt;</span> <span class="token keyword keyword-new">new</span> <span class="token punctuation">{</span> ds<span class="token punctuation">.</span>SourceDocumentId<span class="token punctuation">,</span> ds<span class="token punctuation">.</span>TargetDocumentId <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">IsUnique</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+            entity<span class="token punctuation">.</span><span class="token function">HasOne</span><span class="token punctuation">(</span>ds <span class="token operator">=&gt;</span> ds<span class="token punctuation">.</span>SourceDocument<span class="token punctuation">)</span>
+                <span class="token punctuation">.</span><span class="token function">WithMany</span><span class="token punctuation">(</span>d <span class="token operator">=&gt;</span> d<span class="token punctuation">.</span>SimilaritiesAsSource<span class="token punctuation">)</span>
+                <span class="token punctuation">.</span><span class="token function">OnDelete</span><span class="token punctuation">(</span>DeleteBehavior<span class="token punctuation">.</span>Cascade<span class="token punctuation">)</span><span class="token punctuation">;</span>
+            entity<span class="token punctuation">.</span><span class="token function">HasOne</span><span class="token punctuation">(</span>ds <span class="token operator">=&gt;</span> ds<span class="token punctuation">.</span>TargetDocument<span class="token punctuation">)</span>
+                <span class="token punctuation">.</span><span class="token function">WithMany</span><span class="token punctuation">(</span>d <span class="token operator">=&gt;</span> d<span class="token punctuation">.</span>SimilaritiesAsTarget<span class="token punctuation">)</span>
+                <span class="token punctuation">.</span><span class="token function">OnDelete</span><span class="token punctuation">(</span>DeleteBehavior<span class="token punctuation">.</span>Restrict<span class="token punctuation">)</span><span class="token punctuation">;</span>  <span class="token comment">// Évite cascade multiple</span>
+        <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre><hr>
+<h3 id="-dtosauthdtoscs---objets-de-transfert-auth">📄 DTOs/AuthDTOs.cs - Objets de Transfert Auth </h3>
+<p><strong>Rôle</strong> : Records C# pour les requêtes/réponses d'authentification.</p>
+<pre data-role="codeBlock" data-info="csharp" class="language-csharp csharp"><code><span class="token comment">// Requête d'inscription</span>
+<span class="token keyword keyword-public">public</span> <span class="token keyword keyword-record">record</span> <span class="token class-name">RegisterRequest</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-string">string</span></span> Email<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-string">string</span></span> Password<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-string">string</span></span> Name<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// Requête de connexion</span>
+<span class="token keyword keyword-public">public</span> <span class="token keyword keyword-record">record</span> <span class="token class-name">LoginRequest</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-string">string</span></span> Email<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-string">string</span></span> Password<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// Réponse avec token JWT</span>
+<span class="token keyword keyword-public">public</span> <span class="token keyword keyword-record">record</span> <span class="token class-name">AuthResponse</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-string">string</span></span> Token<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-string">string</span></span> Email<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-string">string</span></span> Name<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// Infos utilisateur</span>
+<span class="token keyword keyword-public">public</span> <span class="token keyword keyword-record">record</span> <span class="token class-name">UserResponse</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> Id<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-string">string</span></span> Email<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-string">string</span></span> Name<span class="token punctuation">,</span> <span class="token class-name">DateTime</span> CreatedAt<span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><hr>
+<h3 id="-dtosdocumentdtoscs---objets-de-transfert-documents">📄 DTOs/DocumentDTOs.cs - Objets de Transfert Documents </h3>
+<p><strong>Rôle</strong> : Records pour les documents et le chat.</p>
+<pre data-role="codeBlock" data-info="csharp" class="language-csharp csharp"><code><span class="token comment">// Réponse document (sans données sensibles)</span>
+<span class="token keyword keyword-public">public</span> <span class="token keyword keyword-record">record</span> <span class="token class-name">DocumentResponse</span><span class="token punctuation">(</span>
+    <span class="token class-name"><span class="token keyword keyword-int">int</span></span> Id<span class="token punctuation">,</span>
+    <span class="token class-name"><span class="token keyword keyword-string">string</span></span> FileName<span class="token punctuation">,</span>
+    <span class="token class-name"><span class="token keyword keyword-string">string</span></span> OriginalFileName<span class="token punctuation">,</span>
+    <span class="token class-name"><span class="token keyword keyword-string">string</span></span> ContentType<span class="token punctuation">,</span>
+    <span class="token class-name"><span class="token keyword keyword-long">long</span></span> FileSize<span class="token punctuation">,</span>
+    <span class="token class-name">DateTime</span> UploadedAt
+<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// Requête de question chat</span>
+<span class="token keyword keyword-public">public</span> <span class="token keyword keyword-record">record</span> <span class="token class-name">ChatRequest</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-string">string</span></span> Question<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// Réponse chat avec sources</span>
+<span class="token keyword keyword-public">public</span> <span class="token keyword keyword-record">record</span> <span class="token class-name">ChatResponse</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-string">string</span></span> Answer<span class="token punctuation">,</span> <span class="token class-name">IEnumerable<span class="token punctuation">&lt;</span>SourceReference<span class="token punctuation">&gt;</span></span> Sources<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// Source utilisée pour la réponse</span>
+<span class="token keyword keyword-public">public</span> <span class="token keyword keyword-record">record</span> <span class="token class-name">SourceReference</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-string">string</span></span> DocumentName<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-string">string</span></span> Text<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-double">double</span></span> Relevance<span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><hr>
+<h3 id="-dtosgraphdtoscs---objets-de-transfert-graphe">📄 DTOs/GraphDTOs.cs - Objets de Transfert Graphe </h3>
+<p><strong>Rôle</strong> : Records pour le graphe de similarité.</p>
+<pre data-role="codeBlock" data-info="csharp" class="language-csharp csharp"><code><span class="token comment">// Nœud du graphe (un document)</span>
+<span class="token keyword keyword-public">public</span> <span class="token keyword keyword-record">record</span> <span class="token class-name">DocumentNode</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> Id<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-string">string</span></span> FileName<span class="token punctuation">,</span> <span class="token class-name">DateTime</span> UploadedAt<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// Arête du graphe (similarité entre 2 docs)</span>
+<span class="token keyword keyword-public">public</span> <span class="token keyword keyword-record">record</span> <span class="token class-name">SimilarityEdge</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> SourceId<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-int">int</span></span> TargetId<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-double">double</span></span> SimilarityScore<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// Réponse complète du graphe</span>
+<span class="token keyword keyword-public">public</span> <span class="token keyword keyword-record">record</span> <span class="token class-name">SimilarityGraphResponse</span><span class="token punctuation">(</span>
+    <span class="token class-name">IEnumerable<span class="token punctuation">&lt;</span>DocumentNode<span class="token punctuation">&gt;</span></span> Nodes<span class="token punctuation">,</span>
+    <span class="token class-name">IEnumerable<span class="token punctuation">&lt;</span>SimilarityEdge<span class="token punctuation">&gt;</span></span> Edges
+<span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><hr>
+<h3 id="-servicesauthservicecs---service-dauthentification">📄 Services/AuthService.cs - Service d'Authentification </h3>
+<p><strong>Rôle</strong> : Génère et valide les tokens JWT.</p>
+<pre data-role="codeBlock" data-info="csharp" class="language-csharp csharp"><code><span class="token keyword keyword-public">public</span> <span class="token keyword keyword-interface">interface</span> <span class="token class-name">IAuthService</span>
+<span class="token punctuation">{</span>
+    <span class="token return-type class-name"><span class="token keyword keyword-string">string</span></span> <span class="token function">GenerateToken</span><span class="token punctuation">(</span><span class="token class-name">User</span> user<span class="token punctuation">)</span><span class="token punctuation">;</span>   <span class="token comment">// Crée un JWT pour l'utilisateur</span>
+    <span class="token return-type class-name"><span class="token keyword keyword-int">int</span><span class="token punctuation">?</span></span> <span class="token function">ValidateToken</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-string">string</span></span> token<span class="token punctuation">)</span><span class="token punctuation">;</span>  <span class="token comment">// Valide et extrait l'userId du token</span>
+<span class="token punctuation">}</span>
+
+<span class="token keyword keyword-public">public</span> <span class="token keyword keyword-class">class</span> <span class="token class-name">AuthService</span> <span class="token punctuation">:</span> <span class="token type-list"><span class="token class-name">IAuthService</span></span>
+<span class="token punctuation">{</span>
+    <span class="token doc-comment comment">/// Génère un token JWT signé avec les claims de l'utilisateur</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-string">string</span></span> <span class="token function">GenerateToken</span><span class="token punctuation">(</span><span class="token class-name">User</span> user<span class="token punctuation">)</span>
+    <span class="token punctuation">{</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> key <span class="token operator">=</span> <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">SymmetricSecurityKey</span><span class="token punctuation">(</span>Encoding<span class="token punctuation">.</span>UTF8<span class="token punctuation">.</span><span class="token function">GetBytes</span><span class="token punctuation">(</span>secretKey<span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> credentials <span class="token operator">=</span> <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">SigningCredentials</span><span class="token punctuation">(</span>key<span class="token punctuation">,</span> SecurityAlgorithms<span class="token punctuation">.</span>HmacSha256<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> claims <span class="token operator">=</span> <span class="token keyword keyword-new">new</span><span class="token punctuation">[</span><span class="token punctuation">]</span> <span class="token punctuation">{</span>
+            <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">Claim</span><span class="token punctuation">(</span>ClaimTypes<span class="token punctuation">.</span>NameIdentifier<span class="token punctuation">,</span> user<span class="token punctuation">.</span>Id<span class="token punctuation">.</span><span class="token function">ToString</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">,</span>  <span class="token comment">// ID utilisateur</span>
+            <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">Claim</span><span class="token punctuation">(</span>ClaimTypes<span class="token punctuation">.</span>Email<span class="token punctuation">,</span> user<span class="token punctuation">.</span>Email<span class="token punctuation">)</span><span class="token punctuation">,</span>                   <span class="token comment">// Email</span>
+            <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">Claim</span><span class="token punctuation">(</span>ClaimTypes<span class="token punctuation">.</span>Name<span class="token punctuation">,</span> user<span class="token punctuation">.</span>Name<span class="token punctuation">)</span><span class="token punctuation">,</span>                     <span class="token comment">// Nom</span>
+            <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">Claim</span><span class="token punctuation">(</span>JwtRegisteredClaimNames<span class="token punctuation">.</span>Jti<span class="token punctuation">,</span> Guid<span class="token punctuation">.</span><span class="token function">NewGuid</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">ToString</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span>  <span class="token comment">// ID unique</span>
+        <span class="token punctuation">}</span><span class="token punctuation">;</span>
+
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> token <span class="token operator">=</span> <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">JwtSecurityToken</span><span class="token punctuation">(</span>
+            <span class="token named-parameter punctuation">issuer</span><span class="token punctuation">:</span> issuer<span class="token punctuation">,</span>
+            <span class="token named-parameter punctuation">audience</span><span class="token punctuation">:</span> audience<span class="token punctuation">,</span>
+            <span class="token named-parameter punctuation">claims</span><span class="token punctuation">:</span> claims<span class="token punctuation">,</span>
+            <span class="token named-parameter punctuation">expires</span><span class="token punctuation">:</span> DateTime<span class="token punctuation">.</span>UtcNow<span class="token punctuation">.</span><span class="token function">AddMinutes</span><span class="token punctuation">(</span>expirationMinutes<span class="token punctuation">)</span><span class="token punctuation">,</span>
+            <span class="token named-parameter punctuation">signingCredentials</span><span class="token punctuation">:</span> credentials
+        <span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token keyword keyword-return">return</span> <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">JwtSecurityTokenHandler</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">WriteToken</span><span class="token punctuation">(</span>token<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+
+    <span class="token doc-comment comment">/// Valide le token et retourne l'userId, ou null si invalide</span>
+    <span class="token keyword keyword-public">public</span> <span class="token return-type class-name"><span class="token keyword keyword-int">int</span><span class="token punctuation">?</span></span> <span class="token function">ValidateToken</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-string">string</span></span> token<span class="token punctuation">)</span>
+    <span class="token punctuation">{</span>
+        <span class="token keyword keyword-try">try</span> <span class="token punctuation">{</span>
+            tokenHandler<span class="token punctuation">.</span><span class="token function">ValidateToken</span><span class="token punctuation">(</span>token<span class="token punctuation">,</span> validationParameters<span class="token punctuation">,</span> <span class="token keyword keyword-out">out</span> <span class="token class-name">SecurityToken</span> validatedToken<span class="token punctuation">)</span><span class="token punctuation">;</span>
+            <span class="token class-name"><span class="token keyword keyword-var">var</span></span> jwtToken <span class="token operator">=</span> <span class="token punctuation">(</span>JwtSecurityToken<span class="token punctuation">)</span>validatedToken<span class="token punctuation">;</span>
+            <span class="token keyword keyword-return">return</span> <span class="token keyword keyword-int">int</span><span class="token punctuation">.</span><span class="token function">Parse</span><span class="token punctuation">(</span>jwtToken<span class="token punctuation">.</span>Claims<span class="token punctuation">.</span><span class="token function">First</span><span class="token punctuation">(</span>x <span class="token operator">=&gt;</span> x<span class="token punctuation">.</span>Type <span class="token operator">==</span> ClaimTypes<span class="token punctuation">.</span>NameIdentifier<span class="token punctuation">)</span><span class="token punctuation">.</span>Value<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token punctuation">}</span> <span class="token keyword keyword-catch">catch</span> <span class="token punctuation">{</span>
+            <span class="token keyword keyword-return">return</span> <span class="token keyword keyword-null">null</span><span class="token punctuation">;</span>  <span class="token comment">// Token invalide ou expiré</span>
+        <span class="token punctuation">}</span>
+    <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre><hr>
+<h3 id="-servicesdocumentservicecs---service-documents">📄 Services/DocumentService.cs - Service Documents </h3>
+<p><strong>Rôle</strong> : Gère l'upload, l'indexation RAG, la recherche et la suppression des documents.</p>
+<pre data-role="codeBlock" data-info="csharp" class="language-csharp csharp"><code><span class="token keyword keyword-public">public</span> <span class="token keyword keyword-interface">interface</span> <span class="token class-name">IDocumentService</span>
+<span class="token punctuation">{</span>
+    <span class="token return-type class-name">Task<span class="token punctuation">&lt;</span>UserDocument<span class="token punctuation">&gt;</span></span> <span class="token function">UploadDocumentAsync</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> userId<span class="token punctuation">,</span> <span class="token class-name">IFormFile</span> file<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token return-type class-name">Task<span class="token punctuation">&lt;</span>IEnumerable<span class="token punctuation">&lt;</span>UserDocument<span class="token punctuation">&gt;</span><span class="token punctuation">&gt;</span></span> <span class="token function">GetUserDocumentsAsync</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> userId<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token return-type class-name">Task<span class="token punctuation">&lt;</span>UserDocument<span class="token punctuation">?</span><span class="token punctuation">&gt;</span></span> <span class="token function">GetDocumentByIdAsync</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> userId<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-int">int</span></span> documentId<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token return-type class-name">Task<span class="token punctuation">&lt;</span><span class="token keyword keyword-bool">bool</span><span class="token punctuation">&gt;</span></span> <span class="token function">DeleteDocumentAsync</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> userId<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-int">int</span></span> documentId<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token return-type class-name">Task<span class="token punctuation">&lt;</span><span class="token punctuation">(</span><span class="token keyword keyword-string">string</span> Answer<span class="token punctuation">,</span> IEnumerable<span class="token punctuation">&lt;</span><span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">&gt;</span> Sources<span class="token punctuation">)</span><span class="token punctuation">&gt;</span></span> <span class="token function">AskQuestionAsync</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> userId<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-string">string</span></span> question<span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+
+<span class="token keyword keyword-public">public</span> <span class="token keyword keyword-class">class</span> <span class="token class-name">DocumentService</span> <span class="token punctuation">:</span> <span class="token type-list"><span class="token class-name">IDocumentService</span></span>
+<span class="token punctuation">{</span>
+    <span class="token doc-comment comment">/// Upload et indexe un document</span>
+    <span class="token keyword keyword-public">public</span> <span class="token keyword keyword-async">async</span> <span class="token return-type class-name">Task<span class="token punctuation">&lt;</span>UserDocument<span class="token punctuation">&gt;</span></span> <span class="token function">UploadDocumentAsync</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> userId<span class="token punctuation">,</span> <span class="token class-name">IFormFile</span> file<span class="token punctuation">)</span>
+    <span class="token punctuation">{</span>
+        <span class="token comment">// 1. Générer nom unique et sauvegarder fichier</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> fileName <span class="token operator">=</span> <span class="token interpolation-string"><span class="token string">$"</span><span class="token interpolation"><span class="token punctuation">{</span><span class="token expression language-csharp">Guid<span class="token punctuation">.</span><span class="token function">NewGuid</span><span class="token punctuation">(</span><span class="token punctuation">)</span></span><span class="token punctuation">}</span></span><span class="token interpolation"><span class="token punctuation">{</span><span class="token expression language-csharp">Path<span class="token punctuation">.</span><span class="token function">GetExtension</span><span class="token punctuation">(</span>file<span class="token punctuation">.</span>FileName<span class="token punctuation">)</span></span><span class="token punctuation">}</span></span><span class="token string">"</span></span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-await">await</span> file<span class="token punctuation">.</span><span class="token function">CopyToAsync</span><span class="token punctuation">(</span><span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">FileStream</span><span class="token punctuation">(</span>filePath<span class="token punctuation">,</span> FileMode<span class="token punctuation">.</span>Create<span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token comment">// 2. Créer entrée en base</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> document <span class="token operator">=</span> <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">UserDocument</span> <span class="token punctuation">{</span> FileName <span class="token operator">=</span> fileName<span class="token punctuation">,</span> <span class="token range operator">..</span><span class="token punctuation">.</span> <span class="token punctuation">}</span><span class="token punctuation">;</span>
+
+        <span class="token comment">// 3. Indexer dans Kernel Memory</span>
+        <span class="token keyword keyword-if">if</span> <span class="token punctuation">(</span>file<span class="token punctuation">.</span>ContentType <span class="token operator">==</span> <span class="token string">"application/pdf"</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+            <span class="token comment">// Essayer parsing standard</span>
+            <span class="token keyword keyword-await">await</span> _memory<span class="token punctuation">.</span><span class="token function">ImportDocumentAsync</span><span class="token punctuation">(</span>filePath<span class="token punctuation">,</span> documentId<span class="token punctuation">,</span> tags<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+            <span class="token comment">// Si échec (PDF scanné), utiliser OCR Vision</span>
+            <span class="token keyword keyword-if">if</span> <span class="token punctuation">(</span><span class="token operator">!</span>indexed<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+                <span class="token class-name"><span class="token keyword keyword-var">var</span></span> ocrText <span class="token operator">=</span> <span class="token keyword keyword-await">await</span> _ocrService<span class="token punctuation">.</span><span class="token function">ExtractTextFromPdfAsync</span><span class="token punctuation">(</span>filePath<span class="token punctuation">)</span><span class="token punctuation">;</span>
+                <span class="token comment">// Indexer le texte OCR</span>
+            <span class="token punctuation">}</span>
+        <span class="token punctuation">}</span>
+
+        <span class="token comment">// 4. Calculer similarités avec autres documents</span>
+        <span class="token keyword keyword-await">await</span> _similarityService<span class="token punctuation">.</span><span class="token function">CalculateSimilaritiesForNewDocumentAsync</span><span class="token punctuation">(</span>document<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token keyword keyword-return">return</span> document<span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+
+    <span class="token doc-comment comment">/// Pose une question et utilise RAG pour répondre</span>
+    <span class="token keyword keyword-public">public</span> <span class="token keyword keyword-async">async</span> <span class="token return-type class-name">Task<span class="token punctuation">&lt;</span><span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">&gt;</span></span> <span class="token function">AskQuestionAsync</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> userId<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-string">string</span></span> question<span class="token punctuation">)</span>
+    <span class="token punctuation">{</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> filter <span class="token operator">=</span> <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">MemoryFilter</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">ByTag</span><span class="token punctuation">(</span><span class="token string">"userId"</span><span class="token punctuation">,</span> userId<span class="token punctuation">.</span><span class="token function">ToString</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token comment">// Kernel Memory recherche dans les documents indexés et génère une réponse</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> answer <span class="token operator">=</span> <span class="token keyword keyword-await">await</span> _memory<span class="token punctuation">.</span><span class="token function">AskAsync</span><span class="token punctuation">(</span>question<span class="token punctuation">,</span> <span class="token named-parameter punctuation">filter</span><span class="token punctuation">:</span> filter<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token comment">// Extraire les sources utilisées</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> sources <span class="token operator">=</span> answer<span class="token punctuation">.</span>RelevantSources
+            <span class="token punctuation">.</span><span class="token function">SelectMany</span><span class="token punctuation">(</span>s <span class="token operator">=&gt;</span> s<span class="token punctuation">.</span>Partitions<span class="token punctuation">.</span><span class="token function">Select</span><span class="token punctuation">(</span>p <span class="token operator">=&gt;</span> <span class="token punctuation">(</span>DocName<span class="token punctuation">,</span> Text<span class="token punctuation">,</span> Relevance<span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token keyword keyword-return">return</span> <span class="token punctuation">(</span>answer<span class="token punctuation">.</span>Result<span class="token punctuation">,</span> sources<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre><hr>
+<h3 id="-servicesocrservicecs---service-ocr">📄 Services/OcrService.cs - Service OCR </h3>
+<p><strong>Rôle</strong> : Extrait le texte des PDFs scannés via GPT-4 Vision.</p>
+<pre data-role="codeBlock" data-info="csharp" class="language-csharp csharp"><code><span class="token keyword keyword-public">public</span> <span class="token keyword keyword-interface">interface</span> <span class="token class-name">IOcrService</span>
+<span class="token punctuation">{</span>
+    <span class="token return-type class-name">Task<span class="token punctuation">&lt;</span><span class="token keyword keyword-string">string</span><span class="token punctuation">&gt;</span></span> <span class="token function">ExtractTextFromPdfAsync</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-string">string</span></span> filePath<span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+
+<span class="token keyword keyword-public">public</span> <span class="token keyword keyword-class">class</span> <span class="token class-name">OcrService</span> <span class="token punctuation">:</span> <span class="token type-list"><span class="token class-name">IOcrService</span></span>
+<span class="token punctuation">{</span>
+    <span class="token doc-comment comment">/// Extrait le texte d'un PDF, avec fallback OCR si parsing échoue</span>
+    <span class="token keyword keyword-public">public</span> <span class="token keyword keyword-async">async</span> <span class="token return-type class-name">Task<span class="token punctuation">&lt;</span><span class="token keyword keyword-string">string</span><span class="token punctuation">&gt;</span></span> <span class="token function">ExtractTextFromPdfAsync</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-string">string</span></span> filePath<span class="token punctuation">)</span>
+    <span class="token punctuation">{</span>
+        <span class="token comment">// 1. Essayer extraction texte standard</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> text <span class="token operator">=</span> <span class="token keyword keyword-await">await</span> <span class="token function">TryExtractTextWithParsingAsync</span><span class="token punctuation">(</span>filePath<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-if">if</span> <span class="token punctuation">(</span>text<span class="token punctuation">.</span>Length <span class="token operator">&gt;=</span> <span class="token number">50</span><span class="token punctuation">)</span> <span class="token keyword keyword-return">return</span> text<span class="token punctuation">;</span>
+
+        <span class="token comment">// 2. Fallback: convertir pages en images et envoyer à GPT-4 Vision</span>
+        <span class="token keyword keyword-return">return</span> <span class="token keyword keyword-await">await</span> <span class="token function">ExtractTextWithVisionAsync</span><span class="token punctuation">(</span>filePath<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+
+    <span class="token doc-comment comment">/// Utilise GPT-4 Vision pour OCR</span>
+    <span class="token keyword keyword-private">private</span> <span class="token keyword keyword-async">async</span> <span class="token return-type class-name">Task<span class="token punctuation">&lt;</span><span class="token keyword keyword-string">string</span><span class="token punctuation">&gt;</span></span> <span class="token function">ExtractTextWithVisionAsync</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-string">string</span></span> filePath<span class="token punctuation">)</span>
+    <span class="token punctuation">{</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> pageCount <span class="token operator">=</span> PDFtoImage<span class="token punctuation">.</span>Conversion<span class="token punctuation">.</span><span class="token function">GetPageCount</span><span class="token punctuation">(</span>filePath<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> maxPages <span class="token operator">=</span> Math<span class="token punctuation">.</span><span class="token function">Min</span><span class="token punctuation">(</span>pageCount<span class="token punctuation">,</span> <span class="token number">10</span><span class="token punctuation">)</span><span class="token punctuation">;</span>  <span class="token comment">// Limite à 10 pages</span>
+
+        <span class="token keyword keyword-for">for</span> <span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> i <span class="token operator">=</span> <span class="token number">0</span><span class="token punctuation">;</span> i <span class="token operator">&lt;</span> maxPages<span class="token punctuation">;</span> i<span class="token operator">++</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+            <span class="token comment">// Convertir page en PNG</span>
+            PDFtoImage<span class="token punctuation">.</span>Conversion<span class="token punctuation">.</span><span class="token function">SavePng</span><span class="token punctuation">(</span>imageStream<span class="token punctuation">,</span> filePath<span class="token punctuation">,</span> <span class="token named-parameter punctuation">page</span><span class="token punctuation">:</span> i<span class="token punctuation">)</span><span class="token punctuation">;</span>
+            <span class="token class-name"><span class="token keyword keyword-var">var</span></span> base64Image <span class="token operator">=</span> Convert<span class="token punctuation">.</span><span class="token function">ToBase64String</span><span class="token punctuation">(</span>imageStream<span class="token punctuation">.</span><span class="token function">ToArray</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+            <span class="token comment">// Envoyer à GPT-4 Vision</span>
+            <span class="token class-name"><span class="token keyword keyword-var">var</span></span> messages <span class="token operator">=</span> <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">List<span class="token punctuation">&lt;</span>ChatMessage<span class="token punctuation">&gt;</span></span> <span class="token punctuation">{</span>
+                <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">SystemChatMessage</span><span class="token punctuation">(</span><span class="token string">"Tu es un assistant OCR. Extrais tout le texte visible."</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
+                <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">UserChatMessage</span><span class="token punctuation">(</span>
+                    ChatMessageContentPart<span class="token punctuation">.</span><span class="token function">CreateTextPart</span><span class="token punctuation">(</span><span class="token string">"Extrais le texte:"</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
+                    ChatMessageContentPart<span class="token punctuation">.</span><span class="token function">CreateImagePart</span><span class="token punctuation">(</span>imageBytes<span class="token punctuation">,</span> <span class="token string">"image/png"</span><span class="token punctuation">)</span>
+                <span class="token punctuation">)</span>
+            <span class="token punctuation">}</span><span class="token punctuation">;</span>
+
+            <span class="token class-name"><span class="token keyword keyword-var">var</span></span> response <span class="token operator">=</span> <span class="token keyword keyword-await">await</span> chatClient<span class="token punctuation">.</span><span class="token function">CompleteChatAsync</span><span class="token punctuation">(</span>messages<span class="token punctuation">)</span><span class="token punctuation">;</span>
+            extractedTexts<span class="token punctuation">.</span><span class="token function">Add</span><span class="token punctuation">(</span>response<span class="token punctuation">.</span>Value<span class="token punctuation">.</span>Content<span class="token punctuation">[</span><span class="token number">0</span><span class="token punctuation">]</span><span class="token punctuation">.</span>Text<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token punctuation">}</span>
+
+        <span class="token keyword keyword-return">return</span> <span class="token keyword keyword-string">string</span><span class="token punctuation">.</span><span class="token function">Join</span><span class="token punctuation">(</span><span class="token string">"\n\n"</span><span class="token punctuation">,</span> extractedTexts<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre><hr>
+<h3 id="-servicessimilarityservicecs---service-similarité">📄 Services/SimilarityService.cs - Service Similarité </h3>
+<p><strong>Rôle</strong> : Calcule les similarités entre documents via embeddings et cosine similarity.</p>
+<pre data-role="codeBlock" data-info="csharp" class="language-csharp csharp"><code><span class="token keyword keyword-public">public</span> <span class="token keyword keyword-interface">interface</span> <span class="token class-name">ISimilarityService</span>
+<span class="token punctuation">{</span>
+    <span class="token return-type class-name">Task</span> <span class="token function">CalculateSimilaritiesForNewDocumentAsync</span><span class="token punctuation">(</span><span class="token class-name">UserDocument</span> newDocument<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token return-type class-name">Task</span> <span class="token function">RecalculateSimilaritiesForDocumentAsync</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> userId<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-int">int</span></span> documentId<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token return-type class-name">Task</span> <span class="token function">RecalculateAllSimilaritiesAsync</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> userId<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token return-type class-name">Task<span class="token punctuation">&lt;</span>SimilarityGraphResponse<span class="token punctuation">&gt;</span></span> <span class="token function">GetSimilarityGraphAsync</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> userId<span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+
+<span class="token keyword keyword-public">public</span> <span class="token keyword keyword-class">class</span> <span class="token class-name">SimilarityService</span> <span class="token punctuation">:</span> <span class="token type-list"><span class="token class-name">ISimilarityService</span></span>
+<span class="token punctuation">{</span>
+    <span class="token keyword keyword-private">private</span> <span class="token keyword keyword-readonly">readonly</span> <span class="token class-name">EmbeddingClient</span> _embeddingClient<span class="token punctuation">;</span>  <span class="token comment">// OpenAI text-embedding-3-small</span>
+    <span class="token keyword keyword-private">private</span> <span class="token keyword keyword-const">const</span> <span class="token class-name"><span class="token keyword keyword-double">double</span></span> MinimumSimilarityThreshold <span class="token operator">=</span> <span class="token number">0.1</span><span class="token punctuation">;</span>
+
+    <span class="token doc-comment comment">/// Calcule les similarités entre un nouveau document et tous les autres</span>
+    <span class="token keyword keyword-public">public</span> <span class="token keyword keyword-async">async</span> <span class="token return-type class-name">Task</span> <span class="token function">CalculateSimilaritiesForNewDocumentAsync</span><span class="token punctuation">(</span><span class="token class-name">UserDocument</span> newDocument<span class="token punctuation">)</span>
+    <span class="token punctuation">{</span>
+        <span class="token comment">// 1. S'assurer que le document a un embedding</span>
+        <span class="token keyword keyword-await">await</span> <span class="token function">EnsureDocumentHasEmbeddingAsync</span><span class="token punctuation">(</span>newDocument<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token comment">// 2. Comparer avec chaque autre document</span>
+        <span class="token keyword keyword-foreach">foreach</span> <span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-var">var</span></span> otherDoc <span class="token keyword keyword-in">in</span> otherDocuments<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+            <span class="token class-name"><span class="token keyword keyword-var">var</span></span> similarity <span class="token operator">=</span> <span class="token function">CalculateCosineSimilarity</span><span class="token punctuation">(</span>newDocEmbedding<span class="token punctuation">,</span> otherEmbedding<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+            <span class="token keyword keyword-if">if</span> <span class="token punctuation">(</span>similarity <span class="token operator">&gt;=</span> MinimumSimilarityThreshold<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+                _dbContext<span class="token punctuation">.</span>DocumentSimilarities<span class="token punctuation">.</span><span class="token function">Add</span><span class="token punctuation">(</span><span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">DocumentSimilarity</span> <span class="token punctuation">{</span>
+                    SourceDocumentId <span class="token operator">=</span> newDocument<span class="token punctuation">.</span>Id<span class="token punctuation">,</span>
+                    TargetDocumentId <span class="token operator">=</span> otherDoc<span class="token punctuation">.</span>Id<span class="token punctuation">,</span>
+                    SimilarityScore <span class="token operator">=</span> similarity
+                <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+            <span class="token punctuation">}</span>
+        <span class="token punctuation">}</span>
+    <span class="token punctuation">}</span>
+
+    <span class="token doc-comment comment">/// Génère l'embedding pour un document s'il n'existe pas</span>
+    <span class="token keyword keyword-private">private</span> <span class="token keyword keyword-async">async</span> <span class="token return-type class-name">Task</span> <span class="token function">EnsureDocumentHasEmbeddingAsync</span><span class="token punctuation">(</span><span class="token class-name">UserDocument</span> document<span class="token punctuation">)</span>
+    <span class="token punctuation">{</span>
+        <span class="token keyword keyword-if">if</span> <span class="token punctuation">(</span><span class="token operator">!</span><span class="token keyword keyword-string">string</span><span class="token punctuation">.</span><span class="token function">IsNullOrEmpty</span><span class="token punctuation">(</span>document<span class="token punctuation">.</span>EmbeddingJson<span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token keyword keyword-return">return</span><span class="token punctuation">;</span>
+
+        <span class="token comment">// Récupérer le texte depuis Kernel Memory</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> searchResults <span class="token operator">=</span> <span class="token keyword keyword-await">await</span> _memory<span class="token punctuation">.</span><span class="token function">SearchAsync</span><span class="token punctuation">(</span><span class="token string">"Summarize the content"</span><span class="token punctuation">,</span> filter<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> textContent <span class="token operator">=</span> <span class="token keyword keyword-string">string</span><span class="token punctuation">.</span><span class="token function">Join</span><span class="token punctuation">(</span><span class="token string">"\n"</span><span class="token punctuation">,</span> searchResults<span class="token punctuation">.</span>Results<span class="token punctuation">.</span><span class="token function">SelectMany</span><span class="token punctuation">(</span><span class="token range operator">..</span><span class="token punctuation">.</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token comment">// Générer l'embedding via OpenAI</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> response <span class="token operator">=</span> <span class="token keyword keyword-await">await</span> _embeddingClient<span class="token punctuation">.</span><span class="token function">GenerateEmbeddingAsync</span><span class="token punctuation">(</span>textContent<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> embedding <span class="token operator">=</span> response<span class="token punctuation">.</span>Value<span class="token punctuation">.</span><span class="token function">ToFloats</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">ToArray</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>  <span class="token comment">// 1536 dimensions</span>
+
+        <span class="token comment">// Stocker en JSON en base</span>
+        document<span class="token punctuation">.</span>EmbeddingJson <span class="token operator">=</span> JsonSerializer<span class="token punctuation">.</span><span class="token function">Serialize</span><span class="token punctuation">(</span>embedding<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-await">await</span> _dbContext<span class="token punctuation">.</span><span class="token function">SaveChangesAsync</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+
+    <span class="token doc-comment comment">/// Calcule la similarité cosinus entre deux vecteurs</span>
+    <span class="token keyword keyword-private">private</span> <span class="token keyword keyword-static">static</span> <span class="token return-type class-name"><span class="token keyword keyword-double">double</span></span> <span class="token function">CalculateCosineSimilarity</span><span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-float">float</span><span class="token punctuation">[</span><span class="token punctuation">]</span></span> a<span class="token punctuation">,</span> <span class="token class-name"><span class="token keyword keyword-float">float</span><span class="token punctuation">[</span><span class="token punctuation">]</span></span> b<span class="token punctuation">)</span>
+    <span class="token punctuation">{</span>
+        <span class="token class-name"><span class="token keyword keyword-double">double</span></span> dotProduct <span class="token operator">=</span> <span class="token number">0</span><span class="token punctuation">,</span> normA <span class="token operator">=</span> <span class="token number">0</span><span class="token punctuation">,</span> normB <span class="token operator">=</span> <span class="token number">0</span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-for">for</span> <span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> i <span class="token operator">=</span> <span class="token number">0</span><span class="token punctuation">;</span> i <span class="token operator">&lt;</span> a<span class="token punctuation">.</span>Length<span class="token punctuation">;</span> i<span class="token operator">++</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+            dotProduct <span class="token operator">+=</span> a<span class="token punctuation">[</span>i<span class="token punctuation">]</span> <span class="token operator">*</span> b<span class="token punctuation">[</span>i<span class="token punctuation">]</span><span class="token punctuation">;</span>
+            normA <span class="token operator">+=</span> a<span class="token punctuation">[</span>i<span class="token punctuation">]</span> <span class="token operator">*</span> a<span class="token punctuation">[</span>i<span class="token punctuation">]</span><span class="token punctuation">;</span>
+            normB <span class="token operator">+=</span> b<span class="token punctuation">[</span>i<span class="token punctuation">]</span> <span class="token operator">*</span> b<span class="token punctuation">[</span>i<span class="token punctuation">]</span><span class="token punctuation">;</span>
+        <span class="token punctuation">}</span>
+        <span class="token comment">// Normalise entre 0 et 1</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> similarity <span class="token operator">=</span> dotProduct <span class="token operator">/</span> <span class="token punctuation">(</span>Math<span class="token punctuation">.</span><span class="token function">Sqrt</span><span class="token punctuation">(</span>normA<span class="token punctuation">)</span> <span class="token operator">*</span> Math<span class="token punctuation">.</span><span class="token function">Sqrt</span><span class="token punctuation">(</span>normB<span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-return">return</span> <span class="token punctuation">(</span>similarity <span class="token operator">+</span> <span class="token number">1</span><span class="token punctuation">)</span> <span class="token operator">/</span> <span class="token number">2</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre><hr>
+<h3 id="-endpointsauthendpointscs---routes-auth">📄 Endpoints/AuthEndpoints.cs - Routes Auth </h3>
+<p><strong>Rôle</strong> : Définit les routes d'authentification.</p>
+<pre data-role="codeBlock" data-info="csharp" class="language-csharp csharp"><code><span class="token keyword keyword-public">public</span> <span class="token keyword keyword-static">static</span> <span class="token return-type class-name"><span class="token keyword keyword-void">void</span></span> <span class="token function">MapAuthEndpoints</span><span class="token punctuation">(</span><span class="token keyword keyword-this">this</span> <span class="token class-name">WebApplication</span> app<span class="token punctuation">)</span>
+<span class="token punctuation">{</span>
+    <span class="token class-name"><span class="token keyword keyword-var">var</span></span> auth <span class="token operator">=</span> app<span class="token punctuation">.</span><span class="token function">MapGroup</span><span class="token punctuation">(</span><span class="token string">"/api/auth"</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">WithTags</span><span class="token punctuation">(</span><span class="token string">"Authentication"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+    <span class="token comment">// POST /api/auth/register - Inscription</span>
+    auth<span class="token punctuation">.</span><span class="token function">MapPost</span><span class="token punctuation">(</span><span class="token string">"/register"</span><span class="token punctuation">,</span> <span class="token keyword keyword-async">async</span> <span class="token punctuation">(</span><span class="token class-name">RegisterRequest</span> request<span class="token punctuation">,</span> <span class="token class-name">AppDbContext</span> db<span class="token punctuation">,</span> <span class="token class-name">IAuthService</span> authService<span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+        <span class="token comment">// Vérifier email unique</span>
+        <span class="token keyword keyword-if">if</span> <span class="token punctuation">(</span><span class="token keyword keyword-await">await</span> db<span class="token punctuation">.</span>Users<span class="token punctuation">.</span><span class="token function">AnyAsync</span><span class="token punctuation">(</span>u <span class="token operator">=&gt;</span> u<span class="token punctuation">.</span>Email <span class="token operator">==</span> request<span class="token punctuation">.</span>Email<span class="token punctuation">)</span><span class="token punctuation">)</span>
+            <span class="token keyword keyword-return">return</span> Results<span class="token punctuation">.</span><span class="token function">BadRequest</span><span class="token punctuation">(</span><span class="token keyword keyword-new">new</span> <span class="token punctuation">{</span> error <span class="token operator">=</span> <span class="token string">"Email already registered"</span> <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token comment">// Hasher le mot de passe avec BCrypt</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> user <span class="token operator">=</span> <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">User</span> <span class="token punctuation">{</span>
+            Email <span class="token operator">=</span> request<span class="token punctuation">.</span>Email<span class="token punctuation">.</span><span class="token function">ToLowerInvariant</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
+            PasswordHash <span class="token operator">=</span> BCrypt<span class="token punctuation">.</span>Net<span class="token punctuation">.</span>BCrypt<span class="token punctuation">.</span><span class="token function">HashPassword</span><span class="token punctuation">(</span>request<span class="token punctuation">.</span>Password<span class="token punctuation">)</span><span class="token punctuation">,</span>
+            Name <span class="token operator">=</span> request<span class="token punctuation">.</span>Name
+        <span class="token punctuation">}</span><span class="token punctuation">;</span>
+
+        db<span class="token punctuation">.</span>Users<span class="token punctuation">.</span><span class="token function">Add</span><span class="token punctuation">(</span>user<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-await">await</span> db<span class="token punctuation">.</span><span class="token function">SaveChangesAsync</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> token <span class="token operator">=</span> authService<span class="token punctuation">.</span><span class="token function">GenerateToken</span><span class="token punctuation">(</span>user<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-return">return</span> Results<span class="token punctuation">.</span><span class="token function">Created</span><span class="token punctuation">(</span><span class="token interpolation-string"><span class="token string">$"/api/users/</span><span class="token interpolation"><span class="token punctuation">{</span><span class="token expression language-csharp">user<span class="token punctuation">.</span>Id</span><span class="token punctuation">}</span></span><span class="token string">"</span></span><span class="token punctuation">,</span> <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">AuthResponse</span><span class="token punctuation">(</span>token<span class="token punctuation">,</span> user<span class="token punctuation">.</span>Email<span class="token punctuation">,</span> user<span class="token punctuation">.</span>Name<span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+    <span class="token comment">// POST /api/auth/login - Connexion</span>
+    auth<span class="token punctuation">.</span><span class="token function">MapPost</span><span class="token punctuation">(</span><span class="token string">"/login"</span><span class="token punctuation">,</span> <span class="token keyword keyword-async">async</span> <span class="token punctuation">(</span><span class="token class-name">LoginRequest</span> request<span class="token punctuation">,</span> <span class="token class-name">AppDbContext</span> db<span class="token punctuation">,</span> <span class="token class-name">IAuthService</span> authService<span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> user <span class="token operator">=</span> <span class="token keyword keyword-await">await</span> db<span class="token punctuation">.</span>Users<span class="token punctuation">.</span><span class="token function">FirstOrDefaultAsync</span><span class="token punctuation">(</span>u <span class="token operator">=&gt;</span> u<span class="token punctuation">.</span>Email <span class="token operator">==</span> request<span class="token punctuation">.</span>Email<span class="token punctuation">.</span><span class="token function">ToLowerInvariant</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token comment">// Vérifier mot de passe</span>
+        <span class="token keyword keyword-if">if</span> <span class="token punctuation">(</span>user <span class="token operator">==</span> <span class="token keyword keyword-null">null</span> <span class="token operator">||</span> <span class="token operator">!</span>BCrypt<span class="token punctuation">.</span>Net<span class="token punctuation">.</span>BCrypt<span class="token punctuation">.</span><span class="token function">Verify</span><span class="token punctuation">(</span>request<span class="token punctuation">.</span>Password<span class="token punctuation">,</span> user<span class="token punctuation">.</span>PasswordHash<span class="token punctuation">)</span><span class="token punctuation">)</span>
+            <span class="token keyword keyword-return">return</span> Results<span class="token punctuation">.</span><span class="token function">Unauthorized</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> token <span class="token operator">=</span> authService<span class="token punctuation">.</span><span class="token function">GenerateToken</span><span class="token punctuation">(</span>user<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-return">return</span> Results<span class="token punctuation">.</span><span class="token function">Ok</span><span class="token punctuation">(</span><span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">AuthResponse</span><span class="token punctuation">(</span>token<span class="token punctuation">,</span> user<span class="token punctuation">.</span>Email<span class="token punctuation">,</span> user<span class="token punctuation">.</span>Name<span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+    <span class="token comment">// GET /api/auth/me - Utilisateur actuel (protégé)</span>
+    auth<span class="token punctuation">.</span><span class="token function">MapGet</span><span class="token punctuation">(</span><span class="token string">"/me"</span><span class="token punctuation">,</span> <span class="token keyword keyword-async">async</span> <span class="token punctuation">(</span><span class="token class-name">HttpContext</span> context<span class="token punctuation">,</span> <span class="token class-name">AppDbContext</span> db<span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> userId <span class="token operator">=</span> <span class="token function">GetUserIdFromClaims</span><span class="token punctuation">(</span>context<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> user <span class="token operator">=</span> <span class="token keyword keyword-await">await</span> db<span class="token punctuation">.</span>Users<span class="token punctuation">.</span><span class="token function">FindAsync</span><span class="token punctuation">(</span>userId<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-return">return</span> Results<span class="token punctuation">.</span><span class="token function">Ok</span><span class="token punctuation">(</span><span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">UserResponse</span><span class="token punctuation">(</span>user<span class="token punctuation">.</span>Id<span class="token punctuation">,</span> user<span class="token punctuation">.</span>Email<span class="token punctuation">,</span> user<span class="token punctuation">.</span>Name<span class="token punctuation">,</span> user<span class="token punctuation">.</span>CreatedAt<span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">RequireAuthorization</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre><hr>
+<h3 id="-endpointsdocumentendpointscs---routes-documents">📄 Endpoints/DocumentEndpoints.cs - Routes Documents </h3>
+<p><strong>Rôle</strong> : Upload, liste, télécharge et supprime les documents.</p>
+<pre data-role="codeBlock" data-info="csharp" class="language-csharp csharp"><code><span class="token keyword keyword-public">public</span> <span class="token keyword keyword-static">static</span> <span class="token return-type class-name"><span class="token keyword keyword-void">void</span></span> <span class="token function">MapDocumentEndpoints</span><span class="token punctuation">(</span><span class="token keyword keyword-this">this</span> <span class="token class-name">WebApplication</span> app<span class="token punctuation">)</span>
+<span class="token punctuation">{</span>
+    <span class="token class-name"><span class="token keyword keyword-var">var</span></span> documents <span class="token operator">=</span> app<span class="token punctuation">.</span><span class="token function">MapGroup</span><span class="token punctuation">(</span><span class="token string">"/api/documents"</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">RequireAuthorization</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+    <span class="token comment">// POST /api/documents/upload - Upload fichier</span>
+    documents<span class="token punctuation">.</span><span class="token function">MapPost</span><span class="token punctuation">(</span><span class="token string">"/upload"</span><span class="token punctuation">,</span> <span class="token keyword keyword-async">async</span> <span class="token punctuation">(</span><span class="token class-name">HttpContext</span> context<span class="token punctuation">,</span> <span class="token class-name">IFormFile</span> file<span class="token punctuation">,</span> <span class="token class-name">IDocumentService</span> docService<span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+        <span class="token comment">// Vérifier type MIME autorisé</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> allowedTypes <span class="token operator">=</span> <span class="token keyword keyword-new">new</span><span class="token punctuation">[</span><span class="token punctuation">]</span> <span class="token punctuation">{</span> <span class="token string">"application/pdf"</span><span class="token punctuation">,</span> <span class="token string">"text/plain"</span><span class="token punctuation">,</span> <span class="token string">"application/msword"</span><span class="token punctuation">,</span> <span class="token range operator">..</span><span class="token punctuation">.</span> <span class="token punctuation">}</span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-if">if</span> <span class="token punctuation">(</span><span class="token operator">!</span>allowedTypes<span class="token punctuation">.</span><span class="token function">Contains</span><span class="token punctuation">(</span>file<span class="token punctuation">.</span>ContentType<span class="token punctuation">)</span><span class="token punctuation">)</span>
+            <span class="token keyword keyword-return">return</span> Results<span class="token punctuation">.</span><span class="token function">BadRequest</span><span class="token punctuation">(</span><span class="token keyword keyword-new">new</span> <span class="token punctuation">{</span> error <span class="token operator">=</span> <span class="token string">"File type not allowed"</span> <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> document <span class="token operator">=</span> <span class="token keyword keyword-await">await</span> docService<span class="token punctuation">.</span><span class="token function">UploadDocumentAsync</span><span class="token punctuation">(</span>userId<span class="token punctuation">,</span> file<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-return">return</span> Results<span class="token punctuation">.</span><span class="token function">Created</span><span class="token punctuation">(</span><span class="token interpolation-string"><span class="token string">$"/api/documents/</span><span class="token interpolation"><span class="token punctuation">{</span><span class="token expression language-csharp">document<span class="token punctuation">.</span>Id</span><span class="token punctuation">}</span></span><span class="token string">"</span></span><span class="token punctuation">,</span> <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">DocumentResponse</span><span class="token punctuation">(</span><span class="token range operator">..</span><span class="token punctuation">.</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+    <span class="token comment">// GET /api/documents - Liste des documents</span>
+    documents<span class="token punctuation">.</span><span class="token function">MapGet</span><span class="token punctuation">(</span><span class="token string">"/"</span><span class="token punctuation">,</span> <span class="token keyword keyword-async">async</span> <span class="token punctuation">(</span><span class="token class-name">HttpContext</span> context<span class="token punctuation">,</span> <span class="token class-name">IDocumentService</span> docService<span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> docs <span class="token operator">=</span> <span class="token keyword keyword-await">await</span> docService<span class="token punctuation">.</span><span class="token function">GetUserDocumentsAsync</span><span class="token punctuation">(</span>userId<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-return">return</span> Results<span class="token punctuation">.</span><span class="token function">Ok</span><span class="token punctuation">(</span>docs<span class="token punctuation">.</span><span class="token function">Select</span><span class="token punctuation">(</span>d <span class="token operator">=&gt;</span> <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">DocumentResponse</span><span class="token punctuation">(</span><span class="token range operator">..</span><span class="token punctuation">.</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+    <span class="token comment">// GET /api/documents/{id}/download - Télécharger fichier</span>
+    documents<span class="token punctuation">.</span><span class="token function">MapGet</span><span class="token punctuation">(</span><span class="token string">"/{id:int}/download"</span><span class="token punctuation">,</span> <span class="token keyword keyword-async">async</span> <span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> id<span class="token punctuation">,</span> <span class="token class-name">HttpContext</span> context<span class="token punctuation">,</span> <span class="token class-name">IDocumentService</span> docService<span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> document <span class="token operator">=</span> <span class="token keyword keyword-await">await</span> docService<span class="token punctuation">.</span><span class="token function">GetDocumentByIdAsync</span><span class="token punctuation">(</span>userId<span class="token punctuation">,</span> id<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> fileBytes <span class="token operator">=</span> <span class="token keyword keyword-await">await</span> File<span class="token punctuation">.</span><span class="token function">ReadAllBytesAsync</span><span class="token punctuation">(</span>filePath<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-return">return</span> Results<span class="token punctuation">.</span><span class="token function">File</span><span class="token punctuation">(</span>fileBytes<span class="token punctuation">,</span> document<span class="token punctuation">.</span>ContentType<span class="token punctuation">,</span> document<span class="token punctuation">.</span>OriginalFileName<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+    <span class="token comment">// DELETE /api/documents/{id} - Supprimer</span>
+    documents<span class="token punctuation">.</span><span class="token function">MapDelete</span><span class="token punctuation">(</span><span class="token string">"/{id:int}"</span><span class="token punctuation">,</span> <span class="token keyword keyword-async">async</span> <span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> id<span class="token punctuation">,</span> <span class="token class-name">HttpContext</span> context<span class="token punctuation">,</span> <span class="token class-name">IDocumentService</span> docService<span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> success <span class="token operator">=</span> <span class="token keyword keyword-await">await</span> docService<span class="token punctuation">.</span><span class="token function">DeleteDocumentAsync</span><span class="token punctuation">(</span>userId<span class="token punctuation">,</span> id<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-return">return</span> <span class="token return-type class-name">success <span class="token punctuation">?</span></span> Results<span class="token punctuation">.</span><span class="token function">NoContent</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">:</span> Results<span class="token punctuation">.</span><span class="token function">NotFound</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre><hr>
+<h3 id="-endpointschatendpointscs---routes-chat">📄 Endpoints/ChatEndpoints.cs - Routes Chat </h3>
+<p><strong>Rôle</strong> : Permet de poser des questions sur les documents.</p>
+<pre data-role="codeBlock" data-info="csharp" class="language-csharp csharp"><code><span class="token keyword keyword-public">public</span> <span class="token keyword keyword-static">static</span> <span class="token return-type class-name"><span class="token keyword keyword-void">void</span></span> <span class="token function">MapChatEndpoints</span><span class="token punctuation">(</span><span class="token keyword keyword-this">this</span> <span class="token class-name">WebApplication</span> app<span class="token punctuation">)</span>
+<span class="token punctuation">{</span>
+    <span class="token class-name"><span class="token keyword keyword-var">var</span></span> chat <span class="token operator">=</span> app<span class="token punctuation">.</span><span class="token function">MapGroup</span><span class="token punctuation">(</span><span class="token string">"/api/chat"</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">RequireAuthorization</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+    <span class="token comment">// POST /api/chat/ask - Poser une question</span>
+    chat<span class="token punctuation">.</span><span class="token function">MapPost</span><span class="token punctuation">(</span><span class="token string">"/ask"</span><span class="token punctuation">,</span> <span class="token keyword keyword-async">async</span> <span class="token punctuation">(</span><span class="token class-name">ChatRequest</span> request<span class="token punctuation">,</span> <span class="token class-name">HttpContext</span> context<span class="token punctuation">,</span> <span class="token class-name">IDocumentService</span> docService<span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+        <span class="token keyword keyword-if">if</span> <span class="token punctuation">(</span><span class="token keyword keyword-string">string</span><span class="token punctuation">.</span><span class="token function">IsNullOrWhiteSpace</span><span class="token punctuation">(</span>request<span class="token punctuation">.</span>Question<span class="token punctuation">)</span><span class="token punctuation">)</span>
+            <span class="token keyword keyword-return">return</span> Results<span class="token punctuation">.</span><span class="token function">BadRequest</span><span class="token punctuation">(</span><span class="token keyword keyword-new">new</span> <span class="token punctuation">{</span> error <span class="token operator">=</span> <span class="token string">"Question is required"</span> <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token comment">// Utilise RAG pour générer une réponse basée sur les documents</span>
+        <span class="token keyword keyword-var">var</span> <span class="token punctuation">(</span>answer<span class="token punctuation">,</span> sources<span class="token punctuation">)</span> <span class="token operator">=</span> <span class="token keyword keyword-await">await</span> docService<span class="token punctuation">.</span><span class="token function">AskQuestionAsync</span><span class="token punctuation">(</span>userId<span class="token punctuation">,</span> request<span class="token punctuation">.</span>Question<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+        <span class="token keyword keyword-return">return</span> Results<span class="token punctuation">.</span><span class="token function">Ok</span><span class="token punctuation">(</span><span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">ChatResponse</span><span class="token punctuation">(</span>
+            answer<span class="token punctuation">,</span>
+            sources<span class="token punctuation">.</span><span class="token function">Select</span><span class="token punctuation">(</span>s <span class="token operator">=&gt;</span> <span class="token keyword keyword-new">new</span> <span class="token constructor-invocation class-name">SourceReference</span><span class="token punctuation">(</span>s<span class="token punctuation">.</span>DocName<span class="token punctuation">,</span> s<span class="token punctuation">.</span>Text<span class="token punctuation">,</span> s<span class="token punctuation">.</span>Relevance<span class="token punctuation">)</span><span class="token punctuation">)</span>
+        <span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre><hr>
+<h3 id="-endpointsgraphendpointscs---routes-graphe">📄 Endpoints/GraphEndpoints.cs - Routes Graphe </h3>
+<p><strong>Rôle</strong> : Récupère et recalcule le graphe de similarité.</p>
+<pre data-role="codeBlock" data-info="csharp" class="language-csharp csharp"><code><span class="token keyword keyword-public">public</span> <span class="token keyword keyword-static">static</span> <span class="token return-type class-name"><span class="token keyword keyword-void">void</span></span> <span class="token function">MapGraphEndpoints</span><span class="token punctuation">(</span><span class="token keyword keyword-this">this</span> <span class="token class-name">WebApplication</span> app<span class="token punctuation">)</span>
+<span class="token punctuation">{</span>
+    <span class="token class-name"><span class="token keyword keyword-var">var</span></span> graph <span class="token operator">=</span> app<span class="token punctuation">.</span><span class="token function">MapGroup</span><span class="token punctuation">(</span><span class="token string">"/api/graph"</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">RequireAuthorization</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+    <span class="token comment">// GET /api/graph/similarity - Récupérer le graphe</span>
+    graph<span class="token punctuation">.</span><span class="token function">MapGet</span><span class="token punctuation">(</span><span class="token string">"/similarity"</span><span class="token punctuation">,</span> <span class="token keyword keyword-async">async</span> <span class="token punctuation">(</span><span class="token class-name">HttpContext</span> context<span class="token punctuation">,</span> <span class="token class-name">ISimilarityService</span> simService<span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+        <span class="token class-name"><span class="token keyword keyword-var">var</span></span> graphData <span class="token operator">=</span> <span class="token keyword keyword-await">await</span> simService<span class="token punctuation">.</span><span class="token function">GetSimilarityGraphAsync</span><span class="token punctuation">(</span>userId<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-return">return</span> Results<span class="token punctuation">.</span><span class="token function">Ok</span><span class="token punctuation">(</span>graphData<span class="token punctuation">)</span><span class="token punctuation">;</span>  <span class="token comment">// { nodes: [...], edges: [...] }</span>
+    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+    <span class="token comment">// POST /api/graph/recalculate/{documentId} - Recalculer pour un document</span>
+    graph<span class="token punctuation">.</span><span class="token function">MapPost</span><span class="token punctuation">(</span><span class="token string">"/recalculate/{documentId:int}"</span><span class="token punctuation">,</span> <span class="token keyword keyword-async">async</span> <span class="token punctuation">(</span><span class="token class-name"><span class="token keyword keyword-int">int</span></span> documentId<span class="token punctuation">,</span> <span class="token class-name">HttpContext</span> context<span class="token punctuation">,</span> <span class="token class-name">ISimilarityService</span> simService<span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+        <span class="token keyword keyword-await">await</span> simService<span class="token punctuation">.</span><span class="token function">RecalculateSimilaritiesForDocumentAsync</span><span class="token punctuation">(</span>userId<span class="token punctuation">,</span> documentId<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-return">return</span> Results<span class="token punctuation">.</span><span class="token function">Ok</span><span class="token punctuation">(</span><span class="token keyword keyword-new">new</span> <span class="token punctuation">{</span> message <span class="token operator">=</span> <span class="token string">"Similarités recalculées"</span> <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+    <span class="token comment">// POST /api/graph/recalculate-all - Recalculer tout</span>
+    graph<span class="token punctuation">.</span><span class="token function">MapPost</span><span class="token punctuation">(</span><span class="token string">"/recalculate-all"</span><span class="token punctuation">,</span> <span class="token keyword keyword-async">async</span> <span class="token punctuation">(</span><span class="token class-name">HttpContext</span> context<span class="token punctuation">,</span> <span class="token class-name">ISimilarityService</span> simService<span class="token punctuation">)</span> <span class="token operator">=&gt;</span> <span class="token punctuation">{</span>
+        <span class="token keyword keyword-await">await</span> simService<span class="token punctuation">.</span><span class="token function">RecalculateAllSimilaritiesAsync</span><span class="token punctuation">(</span>userId<span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token keyword keyword-return">return</span> Results<span class="token punctuation">.</span><span class="token function">Ok</span><span class="token punctuation">(</span><span class="token keyword keyword-new">new</span> <span class="token punctuation">{</span> message <span class="token operator">=</span> <span class="token string">"Toutes les similarités recalculées"</span> <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre><hr>
+<h2 id="flux-dutilisation">Flux d'Utilisation </h2>
+<h3 id="flux-upload-de-document">Flux: Upload de Document </h3>
+<div class="mermaid">sequenceDiagram
+    actor User
+    participant Frontend
+    participant API as DocumentEndpoints
+    participant DocSvc as DocumentService
+    participant OCR as OcrService
+    participant KM as Kernel Memory
+    participant Sim as SimilarityService
+    participant DB as SQLite
+    participant OpenAI
+
+    User-&gt;&gt;Frontend: Sélectionne fichier
+    Frontend-&gt;&gt;API: POST /api/documents/upload
+    API-&gt;&gt;DocSvc: UploadDocumentAsync(userId, file)
+
+    DocSvc-&gt;&gt;DocSvc: Sauvegarde fichier sur disque
+    DocSvc-&gt;&gt;DB: INSERT Document
+
+    alt PDF Standard
+        DocSvc-&gt;&gt;KM: ImportDocumentAsync()
+        KM-&gt;&gt;OpenAI: Crée embeddings
+        KM--&gt;&gt;DocSvc: documentId
+    else PDF Scanné (OCR nécessaire)
+        DocSvc-&gt;&gt;OCR: ExtractTextFromPdfAsync()
+        OCR-&gt;&gt;OCR: Convertit pages en images
+        OCR-&gt;&gt;OpenAI: GPT-4 Vision OCR
+        OpenAI--&gt;&gt;OCR: Texte extrait
+        OCR--&gt;&gt;DocSvc: texte OCR
+        DocSvc-&gt;&gt;KM: ImportDocumentAsync(texte)
+    end
+
+    DocSvc-&gt;&gt;Sim: CalculateSimilaritiesForNewDocumentAsync()
+    Sim-&gt;&gt;OpenAI: GenerateEmbeddingAsync()
+    OpenAI--&gt;&gt;Sim: Vecteur 1536D
+    Sim-&gt;&gt;DB: UPDATE Document.EmbeddingJson
+    Sim-&gt;&gt;Sim: CalculateCosineSimilarity()
+    Sim-&gt;&gt;DB: INSERT DocumentSimilarities
+
+    DocSvc--&gt;&gt;API: Document créé
+    API--&gt;&gt;Frontend: 201 Created
+    Frontend--&gt;&gt;User: Affiche document
+</div><h3 id="flux-poser-une-question-rag">Flux: Poser une Question (RAG) </h3>
+<div class="mermaid">sequenceDiagram
+    actor User
+    participant Frontend
+    participant API as ChatEndpoints
+    participant DocSvc as DocumentService
+    participant KM as Kernel Memory
+    participant OpenAI
+
+    User-&gt;&gt;Frontend: Tape question
+    Frontend-&gt;&gt;API: POST /api/chat/ask {question}
+    API-&gt;&gt;DocSvc: AskQuestionAsync(userId, question)
+
+    DocSvc-&gt;&gt;KM: AskAsync(question, filter=userId)
+
+    Note over KM: 1. Recherche vectorielle
+    KM-&gt;&gt;OpenAI: Embedding de la question
+    OpenAI--&gt;&gt;KM: Vecteur question
+    KM-&gt;&gt;KM: Recherche documents similaires
+
+    Note over KM: 2. Génération réponse
+    KM-&gt;&gt;OpenAI: GPT-4 avec contexte docs
+    OpenAI--&gt;&gt;KM: Réponse générée
+
+    KM--&gt;&gt;DocSvc: {Result, RelevantSources}
+    DocSvc--&gt;&gt;API: (answer, sources)
+    API--&gt;&gt;Frontend: ChatResponse
+    Frontend--&gt;&gt;User: Affiche réponse + sources
+</div><hr>
+<h2 id="architecture-ia--rag">Architecture IA / RAG </h2>
+<div class="mermaid">flowchart TB
+    subgraph "1. INGESTION"
+        UPLOAD[📄 Upload Document]
+        PARSE[📝 Parsing/OCR]
+        CHUNK[✂️ Chunking]
+        EMB1[🔢 Embeddings]
+        STORE[💾 Stockage]
+    end
+
+    subgraph "2. RETRIEVAL"
+        QUERY[❓ Question User]
+        EMB2[🔢 Embedding Question]
+        SEARCH[🔍 Recherche Vectorielle]
+        RANK[📊 Ranking]
+    end
+
+    subgraph "3. GENERATION"
+        CONTEXT[📋 Contexte]
+        PROMPT[📝 Prompt Engineering]
+        LLM[🤖 GPT-4]
+        ANSWER[💬 Réponse]
+    end
+
+    UPLOAD --&gt; PARSE
+    PARSE --&gt; CHUNK
+    CHUNK --&gt; EMB1
+    EMB1 --&gt; STORE
+
+    QUERY --&gt; EMB2
+    EMB2 --&gt; SEARCH
+    SEARCH --&gt; RANK
+    RANK --&gt; CONTEXT
+
+    CONTEXT --&gt; PROMPT
+    PROMPT --&gt; LLM
+    LLM --&gt; ANSWER
+
+    subgraph "OpenAI APIs"
+        EMB_API[text-embedding-3-small]
+        GPT_API[gpt-4o]
+        VIS_API[gpt-4o Vision]
+    end
+
+    EMB1 -.-&gt; EMB_API
+    EMB2 -.-&gt; EMB_API
+    LLM -.-&gt; GPT_API
+    PARSE -.-&gt; VIS_API
+
+    style UPLOAD fill:#00d2ff
+    style ANSWER fill:#2ed573
+    style LLM fill:#ff6b6b
+</div><h3 id="détail-du-processus-rag">Détail du Processus RAG </h3>
+<div class="mermaid">graph LR
+    subgraph "Kernel Memory"
+        A[Document PDF] --&gt; B[Parser]
+        B --&gt; C[Chunks 500 tokens]
+        C --&gt; D[OpenAI Embeddings]
+        D --&gt; E[Vector DB]
+    end
+
+    subgraph "Question Answering"
+        F[Question] --&gt; G[Embedding Question]
+        G --&gt; H[Cosine Similarity]
+        E --&gt; H
+        H --&gt; I[Top K Chunks]
+        I --&gt; J[Prompt + Contexte]
+        J --&gt; K[GPT-4]
+        K --&gt; L[Réponse]
+    end
+
+    style E fill:#ff6b6b
+    style K fill:#00d2ff
+</div><h3 id="calcul-de-similarité-entre-documents">Calcul de Similarité entre Documents </h3>
+<div class="mermaid">flowchart LR
+    subgraph "Document A"
+        A1[Texte A] --&gt; A2[Embedding A&lt;br/&gt;1536 dimensions]
+    end
+
+    subgraph "Document B"
+        B1[Texte B] --&gt; B2[Embedding B&lt;br/&gt;1536 dimensions]
+    end
+
+    subgraph "Cosine Similarity"
+        A2 --&gt; COS[cos θ = A·B / ||A||×||B||]
+        B2 --&gt; COS
+        COS --&gt; SCORE[Score 0.0 - 1.0]
+    end
+
+    SCORE --&gt; |&gt;0.8| HIGH[🟢 Très similaire]
+    SCORE --&gt; |0.5-0.8| MED[🟡 Moyennement similaire]
+    SCORE --&gt; |&lt;0.5| LOW[🔴 Peu similaire]
+
+    style COS fill:#ff6b6b
+    style HIGH fill:#2ed573
+</div><hr>
+<h2 id="schéma-des-api">Schéma des API </h2>
+<div class="mermaid">graph TB
+    subgraph "API REST"
+        subgraph "Auth /api/auth"
+            POST_REG[POST /register]
+            POST_LOG[POST /login]
+            GET_ME[GET /me 🔒]
+        end
+
+        subgraph "Documents /api/documents 🔒"
+            POST_UP[POST /upload]
+            GET_LIST[GET /]
+            GET_DL[GET /{id}/download]
+            DEL_DOC[DELETE /{id}]
+        end
+
+        subgraph "Chat /api/chat 🔒"
+            POST_ASK[POST /ask]
+        end
+
+        subgraph "Graph /api/graph 🔒"
+            GET_SIM[GET /similarity]
+            POST_REC[POST /recalculate/{id}]
+            POST_ALL[POST /recalculate-all]
+        end
+    end
+
+    style POST_REG fill:#2ed573
+    style POST_LOG fill:#2ed573
+    style POST_UP fill:#00d2ff
+    style POST_ASK fill:#ff6b6b
+</div><h3 id="tableau-des-endpoints">Tableau des Endpoints </h3>
+<table>
+<thead>
+<tr>
+<th>Méthode</th>
+<th>Route</th>
+<th>Auth</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POST</td>
+<td><code>/api/auth/register</code></td>
+<td>❌</td>
+<td>Inscription</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/auth/login</code></td>
+<td>❌</td>
+<td>Connexion</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/auth/me</code></td>
+<td>✅</td>
+<td>Infos utilisateur</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/documents/upload</code></td>
+<td>✅</td>
+<td>Upload document</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/documents</code></td>
+<td>✅</td>
+<td>Liste documents</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/documents/{id}/download</code></td>
+<td>✅</td>
+<td>Télécharger</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td><code>/api/documents/{id}</code></td>
+<td>✅</td>
+<td>Supprimer</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/chat/ask</code></td>
+<td>✅</td>
+<td>Poser question</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/graph/similarity</code></td>
+<td>✅</td>
+<td>Graphe similarité</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/graph/recalculate-all</code></td>
+<td>✅</td>
+<td>Recalculer tout</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="diagrammes-de-séquence">Diagrammes de Séquence </h2>
+<h3 id="authentification-complète">Authentification Complète </h3>
+<div class="mermaid">sequenceDiagram
+    actor User
+    participant Frontend
+    participant API as AuthEndpoints
+    participant DB as SQLite
+    participant JWT as AuthService
+
+    Note over User,JWT: 📝 INSCRIPTION
+    User-&gt;&gt;Frontend: Remplit formulaire
+    Frontend-&gt;&gt;API: POST /register {email, password, name}
+    API-&gt;&gt;DB: SELECT WHERE email = ?
+    alt Email existe
+        API--&gt;&gt;Frontend: 400 Email already registered
+    else Email disponible
+        API-&gt;&gt;API: BCrypt.HashPassword(password)
+        API-&gt;&gt;DB: INSERT User
+        API-&gt;&gt;JWT: GenerateToken(user)
+        JWT--&gt;&gt;API: eyJhbGc...
+        API--&gt;&gt;Frontend: 201 {token, email, name}
+        Frontend-&gt;&gt;Frontend: localStorage.setItem('token', token)
+    end
+
+    Note over User,JWT: 🔐 CONNEXION
+    User-&gt;&gt;Frontend: Email + Mot de passe
+    Frontend-&gt;&gt;API: POST /login {email, password}
+    API-&gt;&gt;DB: SELECT WHERE email = ?
+    alt User non trouvé
+        API--&gt;&gt;Frontend: 401 Unauthorized
+    else User trouvé
+        API-&gt;&gt;API: BCrypt.Verify(password, hash)
+        alt Mot de passe incorrect
+            API--&gt;&gt;Frontend: 401 Unauthorized
+        else Mot de passe correct
+            API-&gt;&gt;JWT: GenerateToken(user)
+            JWT--&gt;&gt;API: eyJhbGc...
+            API--&gt;&gt;Frontend: 200 {token, email, name}
+        end
+    end
+</div><hr>
+<h2 id="diagramme-de-composants">Diagramme de Composants </h2>
+<div class="mermaid">C4Component
+    title Diagramme de Composants - RAG Document App
+
+    Container_Boundary(frontend, "Frontend") {
+        Component(ui, "SPA", "HTML/JS/CSS", "Interface utilisateur")
+        Component(visjs, "vis.js", "Lib", "Visualisation graphe")
+    }
+
+    Container_Boundary(backend, "Backend ASP.NET Core") {
+        Component(auth_ep, "AuthEndpoints", "Minimal API", "Routes auth")
+        Component(doc_ep, "DocumentEndpoints", "Minimal API", "Routes docs")
+        Component(chat_ep, "ChatEndpoints", "Minimal API", "Routes chat")
+        Component(graph_ep, "GraphEndpoints", "Minimal API", "Routes graphe")
+
+        Component(auth_svc, "AuthService", "Service", "JWT")
+        Component(doc_svc, "DocumentService", "Service", "Docs + RAG")
+        Component(sim_svc, "SimilarityService", "Service", "Similarités")
+        Component(ocr_svc, "OcrService", "Service", "OCR Vision")
+
+        Component(km, "Kernel Memory", "Lib", "RAG Engine")
+        Component(ef, "EF Core", "ORM", "Data access")
+    }
+
+    Container_Boundary(storage, "Stockage") {
+        ComponentDb(sqlite, "SQLite", "DB", "ragdocument.db")
+        Component(files, "Uploads/", "FS", "Fichiers")
+    }
+
+    Container_Boundary(external, "Services Externes") {
+        Component(openai, "OpenAI API", "API", "GPT-4, Embeddings, Vision")
+    }
+
+    Rel(ui, auth_ep, "HTTP")
+    Rel(ui, doc_ep, "HTTP")
+    Rel(ui, chat_ep, "HTTP")
+    Rel(ui, graph_ep, "HTTP")
+    Rel(visjs, graph_ep, "HTTP")
+
+    Rel(auth_ep, auth_svc, "")
+    Rel(doc_ep, doc_svc, "")
+    Rel(chat_ep, doc_svc, "")
+    Rel(graph_ep, sim_svc, "")
+
+    Rel(doc_svc, sim_svc, "")
+    Rel(doc_svc, ocr_svc, "")
+    Rel(doc_svc, km, "")
+    Rel(sim_svc, km, "")
+
+    Rel(auth_svc, ef, "")
+    Rel(doc_svc, ef, "")
+    Rel(sim_svc, ef, "")
+
+    Rel(ef, sqlite, "")
+    Rel(doc_svc, files, "")
+
+    Rel(km, openai, "")
+    Rel(sim_svc, openai, "")
+    Rel(ocr_svc, openai, "")
+</div><hr>
+<h2 id="diagramme-de-déploiement">Diagramme de Déploiement </h2>
+<div class="mermaid">graph TB
+    subgraph "Client"
+        BROWSER[🌐 Navigateur Web]
+    end
+
+    subgraph "Serveur"
+        subgraph "Kestrel Server"
+            ASPNET[ASP.NET Core&lt;br/&gt;:5172]
+            STATIC[Static Files&lt;br/&gt;wwwroot/]
+        end
+
+        subgraph "Stockage Local"
+            SQLITE[(SQLite&lt;br/&gt;ragdocument.db)]
+            UPLOADS[📁 Uploads/]
+        end
+    end
+
+    subgraph "Cloud - OpenAI"
+        GPT4[GPT-4o]
+        EMB[text-embedding-3-small]
+        VISION[GPT-4o Vision]
+    end
+
+    BROWSER &lt;--&gt;|HTTP/HTTPS| ASPNET
+    BROWSER &lt;--&gt;|HTTP| STATIC
+    ASPNET &lt;--&gt; SQLITE
+    ASPNET &lt;--&gt; UPLOADS
+    ASPNET &lt;--&gt;|HTTPS API| GPT4
+    ASPNET &lt;--&gt;|HTTPS API| EMB
+    ASPNET &lt;--&gt;|HTTPS API| VISION
+
+    style BROWSER fill:#00d2ff
+    style ASPNET fill:#512bd4
+    style GPT4 fill:#74aa9c
+</div><hr>
+<h2 id="résumé">Résumé </h2>
+<p>Cette application est un <strong>système RAG complet</strong> qui permet de :</p>
+<ol>
+<li><strong>Gérer des utilisateurs</strong> avec authentification JWT sécurisée (BCrypt)</li>
+<li><strong>Uploader des documents</strong> de différents formats avec OCR automatique pour les PDFs scannés</li>
+<li><strong>Indexer le contenu</strong> dans Kernel Memory pour recherche sémantique</li>
+<li><strong>Poser des questions</strong> en langage naturel avec génération de réponses contextuelles</li>
+<li><strong>Visualiser les similarités</strong> entre documents sous forme de graphe interactif</li>
+<li><strong>Calculer des embeddings</strong> et les stocker pour persistance</li>
+</ol>
+<h3 id="points-clés-techniques">Points Clés Techniques </h3>
+<table>
+<thead>
+<tr>
+<th>Aspect</th>
+<th>Implémentation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Auth</strong></td>
+<td>JWT HS256 + BCrypt</td>
+</tr>
+<tr>
+<td><strong>ORM</strong></td>
+<td>Entity Framework Core + SQLite</td>
+</tr>
+<tr>
+<td><strong>RAG</strong></td>
+<td>Microsoft Kernel Memory</td>
+</tr>
+<tr>
+<td><strong>Embeddings</strong></td>
+<td>OpenAI text-embedding-3-small (1536D)</td>
+</tr>
+<tr>
+<td><strong>Chat</strong></td>
+<td>OpenAI GPT-4o</td>
+</tr>
+<tr>
+<td><strong>OCR</strong></td>
+<td>GPT-4o Vision + PDFtoImage</td>
+</tr>
+<tr>
+<td><strong>Similarité</strong></td>
+<td>Cosine Similarity</td>
+</tr>
+<tr>
+<td><strong>Graphe</strong></td>
+<td>vis.js Network</td>
+</tr>
+</tbody>
+</table>
+
+      </div>
+      
+      
+    
+    
+    <script type="module">
+// TODO: If ZenUML gets integrated into mermaid in the future,
+//      we can remove the following lines.
+
+
+var MERMAID_CONFIG = ({"startOnLoad":false});
+if (typeof MERMAID_CONFIG !== 'undefined') {
+  MERMAID_CONFIG.startOnLoad = false
+  MERMAID_CONFIG.cloneCssStyles = false
+  MERMAID_CONFIG.theme = "default"
+}
+
+mermaid.initialize(MERMAID_CONFIG || {})
+if (typeof(window['Reveal']) !== 'undefined') {
+  function mermaidRevealHelper(event) {
+    var currentSlide = event.currentSlide
+    var diagrams = currentSlide.querySelectorAll('.mermaid')
+    for (var i = 0; i < diagrams.length; i++) {
+      var diagram = diagrams[i]
+      if (!diagram.hasAttribute('data-processed')) {
+        mermaid.init(null, diagram, ()=> {
+          Reveal.slide(event.indexh, event.indexv)
+        })
+      }
+    }
+  }
+  Reveal.addEventListener('slidetransitionend', mermaidRevealHelper)
+  Reveal.addEventListener('ready', mermaidRevealHelper)
+  await mermaid.run({
+    nodes: document.querySelectorAll('.mermaid')
+  })
+} else {
+  await mermaid.run({
+    nodes: document.querySelectorAll('.mermaid')
+  })
+}
+</script>
+    
+    
+    
+  
+    </body></html>
